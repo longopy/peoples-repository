@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-11-28 09:51 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-11-28 16:09 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -29,34 +29,6 @@
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
       "version": "9.1.90",
       "size": 131308654
-    },
-    {
-      "name": "Spotify (Taurus 0.60.6)",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "@ipavault",
-      "version": "9.1.90",
-      "versionDate": "2026-11-11",
-      "size": 138906230,
-      "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | Builds of Spotify 9.1.90 (Taurus 0.60.6)\n\n▪Taurus is a GPL-3.0 fork of Chroma.pw\n▪Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\n▪Liquid Glass\nBuilds:\n▪Taurus 0.60.6 (Patched)\n▪Taurus 0.60.6 (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\nMore Info\n\nBuild by: @ipavault\n\nTaurus 0.60.6 by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1302.png",
-      "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1302-Spotify%209.1.90%20%28Taurus%200.60.6%29%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "9.1.90",
-          "date": "2026-11-11",
-          "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | Builds of Spotify 9.1.90 (Taurus 0.60.6) ▪Taurus is a GPL-3.0 fork of Chroma.pw ▪Ad blocking, Offline Listening (Pixie), and Spotify…",
-          "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1302-Spotify%209.1.90%20%28Taurus%200.60.6%29%20%5B@ipavault%5D.ipa",
-          "size": 138906230,
-          "minOSVersion": "16.1"
-        }
-      ],
-      "subtitle": "Tweaks: SpotifyAudioProbe, spotifyglass",
-      "tintColor": "#7ED29D",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1302.png",
-      "bundleID": "com.spotify.client",
-      "fullDate": "20261111040052",
-      "type": 1
     },
     {
       "name": "Spotify",
@@ -175,26 +147,26 @@
       "minOSVersion": "16.1"
     },
     {
-      "name": "Unbound 1.12.9 (Discord 357.0 - TestFlight)",
+      "name": "Unbound 1.13.0 (Discord 357.0 - TestFlight)",
       "bundleIdentifier": "com.hammerandchisel.discord.testflight",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
       "subtitle": "Mod by marioparaschiv",
-      "localizedDescription": "This is modded Discord TestFlight with Unbound 1.12.9 Injected.\nBuilt on Discord's TestFlight, beta and alpha. Expect breakage.\nRead more about the mod here: https://unbound.rip/",
+      "localizedDescription": "This is modded Discord TestFlight with Unbound 1.13.0 Injected.\nBuilt on Discord's TestFlight, beta and alpha. Expect breakage.\nRead more about the mod here: https://unbound.rip/",
       "tintColor": "#AEB2E2",
       "versions": [
         {
           "version": "357.0",
-          "date": "2026-11-27T00:00:00Z",
-          "localizedDescription": "This uses version 357.0 of Discord TestFlight Build with Unbound 1.12.9 injected.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.12.9%20-%20Discord%20357.0-TestFlight.ipa",
-          "size": 82498785
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "This uses version 357.0 of Discord TestFlight Build with Unbound 1.13.0 injected.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
+          "size": 105907762
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.12.9%20-%20Discord%20357.0-TestFlight.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
       "version": "357.0",
-      "size": 82498785
+      "size": 105907762
     },
     {
       "name": "Reddit",
@@ -225,31 +197,31 @@
       "type": 1
     },
     {
-      "name": "Instagram (Regram 7.1 · no plugins)",
+      "name": "Instagram (Regram 7.2 · no plugins)",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "@ipavault",
-      "version": "456.0.0",
-      "versionDate": "2026-11-20",
-      "size": 331347884,
+      "version": "457.0.0",
+      "versionDate": "2026-11-28",
+      "size": 330592758,
       "minOSVersion": "16.3",
-      "localizedDescription": "Tweaks: Regram\n\n@ipavault | Builds of Instagram 456.0.0\n\n▪Updated to Regram 7.1 cracked\n⚠️ Use Regram build if you use Feather and a Paid Certificate \n⚠️ Use Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\nDecrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1465.png",
-      "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1465-Regram%207.1%20%28IG%20456.0.0%29%20No%20Plugins.ipa",
+      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.2 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1587.png",
+      "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
-          "version": "456.0.0",
-          "date": "2026-11-20",
-          "localizedDescription": "Tweaks: Regram\n\n@ipavault | Builds of Instagram 456.0.0 ▪Updated to Regram 7.1 cracked ⚠️ Use Regram build if you use Feather and a Paid Certificate ⚠️ Use Regram…",
-          "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1465-Regram%207.1%20%28IG%20456.0.0%29%20No%20Plugins.ipa",
-          "size": 331347884,
+          "version": "457.0.0",
+          "date": "2026-11-28",
+          "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0 😍 Updated to Regram 7.2 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
+          "downloadURL": "https://fastsign.dev/d/64ucoi77/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+          "size": 330592758,
           "minOSVersion": "16.3"
         }
       ],
       "subtitle": "Tweaks: Regram",
       "tintColor": "#D382BD",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1465.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1587.png",
       "bundleID": "com.burbn.instagram",
-      "fullDate": "20261120040032",
+      "fullDate": "20261128122104",
       "type": 1
     },
     {
