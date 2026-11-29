@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 16:59 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 17:28 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -31,6 +31,66 @@
       "size": 131308654
     },
     {
+      "name": "EeveeSpotify (Stable Patched)",
+      "bundleIdentifier": "com.spotify.client.patched",
+      "developerName": "estrogencat",
+      "subtitle": "Patched stable spotify, use with paid cert... // This tweak makes Spotify think you have a Premium subscription, granting free listening, just like Spotilife, and provides some additional features like custom lyrics.",
+      "localizedDescription": "Patched stable spotify, use with paid certificate.",
+      "iconURL": "https://softgaypaws.com/assets/etc/eevee.jpg",
+      "tintColor": "#A9D0AD",
+      "category": "lifestyle",
+      "screenshots": [
+        "https://softgaypaws.com/assets/screenshots/IMG_1335.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1336.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1337.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1338.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1339.jpg",
+        "https://softgaypaws.com/assets/screenshots/IMG_1340.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1341.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1342.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1343.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1344.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1345.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1346.PNG",
+        "https://softgaypaws.com/assets/screenshots/IMG_1347.PNG"
+      ],
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-11-28T07:11:41Z",
+          "size": 133378691,
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0-patched.ipa",
+          "buildVersion": "920202587",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "This will let you play your imported music on Spotify.",
+          "NSBluetoothAlwaysUsageDescription": "This lets you unlock new ways of interacting with other devices compatible with Spotify via Bluetooth.",
+          "NSCalendarsUsageDescription": "This lets Spotify view and add events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This lets Spotify add events to your calendar.",
+          "NSCameraUsageDescription": "This lets you use your camera to scan or upload images.",
+          "NSContactsUsageDescription": "This lets Spotify access calendars you may have shared with your contacts.",
+          "NSFaceIDUsageDescription": "This lets you set access restrictions using Face ID.",
+          "NSHealthShareUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSHealthUpdateUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSLocalNetworkUsageDescription": "This lets you listen on different devices. Spotify will also get access to local audio files.",
+          "NSLocationWhenInUseUsageDescription": "Your location is used to improve your recommendations and experience on Spotify.",
+          "NSMicrophoneUsageDescription": "This lets you control Spotify using your voice.",
+          "NSMotionUsageDescription": "We will use this to understand which audio motivates you most.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save images to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "This lets you select images from your Photo Library.",
+          "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
+        }
+      },
+      "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0-patched.ipa",
+      "version": "9.2.2",
+      "size": 133378691,
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Taurus (v0.60.6 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
@@ -56,34 +116,6 @@
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "bundleID": "com.spotify.client",
       "fullDate": "20261118040040",
-      "type": 1
-    },
-    {
-      "name": "EeveeSpotifyReincarnated (v7.5.0 - Not Patched) IPAVault",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "TubeVault",
-      "version": "9.2.2",
-      "versionDate": "2026-11-21",
-      "size": 132088596,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: EeveeSpotify\n\nThis is a modded version of Spotify. This works with sidestore!!\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28EeveeSpotify%207.5.0%29%20No%20Plugins.ipa",
-      "versions": [
-        {
-          "version": "9.2.2",
-          "date": "2026-11-21",
-          "localizedDescription": "Tweaks: EeveeSpotify\n\nThis is a modded version of Spotify. This works with sidestore!!",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28EeveeSpotify%207.5.0%29%20No%20Plugins.ipa",
-          "size": 132088596,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: EeveeSpotify",
-      "tintColor": "#7FD29D",
-      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "bundleID": "com.spotify.client",
-      "fullDate": "20261121040050",
       "type": 1
     },
     {
