@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 17:28 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 17:35 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -31,11 +31,11 @@
       "size": 131308654
     },
     {
-      "name": "EeveeSpotify (Stable Patched)",
-      "bundleIdentifier": "com.spotify.client.patched",
+      "name": "EeveeSpotify (Stable)",
+      "bundleIdentifier": "com.spotify.client",
       "developerName": "estrogencat",
-      "subtitle": "Patched stable spotify, use with paid cert... // This tweak makes Spotify think you have a Premium subscription, granting free listening, just like Spotilife, and provides some additional features like custom lyrics.",
-      "localizedDescription": "Patched stable spotify, use with paid certificate.",
+      "subtitle": "Regular Stable Spotify, use with AltStore/SideStore.",
+      "localizedDescription": "Regular Stable Spotify, use with AltStore/SideStore.",
       "iconURL": "https://softgaypaws.com/assets/etc/eevee.jpg",
       "tintColor": "#A9D0AD",
       "category": "lifestyle",
@@ -58,8 +58,8 @@
         {
           "version": "9.2.2",
           "date": "2026-11-28T07:11:41Z",
-          "size": 133378691,
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0-patched.ipa",
+          "size": 133395127,
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
           "buildVersion": "920202587",
           "minOSVersion": "16.0"
         }
@@ -85,9 +85,9 @@
           "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
         }
       },
-      "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0-patched.ipa",
+      "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
       "version": "9.2.2",
-      "size": 133378691,
+      "size": 133395127,
       "minOSVersion": "16.0"
     },
     {
