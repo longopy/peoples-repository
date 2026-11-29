@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 16:14 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-11-29 16:59 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -31,31 +31,59 @@
       "size": 131308654
     },
     {
-      "name": "Spotify",
+      "name": "Taurus (v0.60.6 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
-      "developerName": "@ipavault",
-      "version": "9.2.0",
+      "developerName": "TubeVault",
+      "version": "9.1.90",
       "versionDate": "2026-11-18",
-      "size": 149195832,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: EeveeSpotify, SpotifyAudioProbe\n\n@ipavault | Builds of Spotify 9.2.0\n\nLatest commits; Fixes some bugs\n▪Pixie Download Manager included\nBuilds:\n▪EeveeSpotify 7.5.0 (Patched)\n▪EeveeSpotify 7.5.0 (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access EeveeSpotify settings:\n\n1.) Go to Spotify Settings\n2.) Tap EeveeSpotify\n✅ Patched\n✅ OpenInSpotify Safari Extension\nRelease Notes (EeveeSpotify Reincarnated)\n\nBuild by: @ipavault\n\nEeveeSpotify Reincarnated 7.5.0 by SideloadLabs\nPixie Download Manager by Glongq\nDecrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1428.png",
-      "downloadURL": "https://fastsign.dev/d/rrghujys/ipavault/1428-Spotify%209.2.0%20%28EeveeSpotify%207.5.0%29%20%5B@ipavault%5D.ipa",
+      "size": 137833350,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. This works with sidestore!!\nThe Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI.\nRead more here https://github.com/samj-exe/taurus\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20%28Taurus%200.60.6%29%20No%20Plugins.ipa",
       "versions": [
         {
-          "version": "9.2.0",
+          "version": "9.1.90",
           "date": "2026-11-18",
-          "localizedDescription": "Tweaks: EeveeSpotify, SpotifyAudioProbe\n\n@ipavault | Builds of Spotify 9.2.0 Latest commits; Fixes some bugs ▪Pixie Download Manager included Builds: ▪EeveeSpotify 7.5.0 (Patched)…",
-          "downloadURL": "https://fastsign.dev/d/rrghujys/ipavault/1428-Spotify%209.2.0%20%28EeveeSpotify%207.5.0%29%20%5B@ipavault%5D.ipa",
-          "size": 149195832,
+          "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. This works with sidestore!! The Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20%28Taurus%200.60.6%29%20No%20Plugins.ipa",
+          "size": 137833350,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "subtitle": "Tweaks: SpotifyAudioProbe, spotifyglass",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261118040040",
+      "type": 1
+    },
+    {
+      "name": "EeveeSpotifyReincarnated (v7.5.0 - Not Patched) IPAVault",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "TubeVault",
+      "version": "9.2.2",
+      "versionDate": "2026-11-21",
+      "size": 132088596,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Tweaks: EeveeSpotify\n\nThis is a modded version of Spotify. This works with sidestore!!\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28EeveeSpotify%207.5.0%29%20No%20Plugins.ipa",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-11-21",
+          "localizedDescription": "Tweaks: EeveeSpotify\n\nThis is a modded version of Spotify. This works with sidestore!!",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28EeveeSpotify%207.5.0%29%20No%20Plugins.ipa",
+          "size": 132088596,
           "minOSVersion": "15.0"
         }
       ],
-      "subtitle": "Tweaks: EeveeSpotify, SpotifyAudioProbe",
-      "tintColor": "#7ED29D",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1428.png",
+      "subtitle": "Tweaks: EeveeSpotify",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "bundleID": "com.spotify.client",
-      "fullDate": "20261118040040",
+      "fullDate": "20261121040050",
       "type": 1
     },
     {
@@ -277,32 +305,26 @@
       "type": 1
     },
     {
-      "name": "Twitch (TwitchAdBlock 0.1.27 Glass)",
+      "name": "TwitchAdBlock (v0.1.27 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
-      "developerName": "@ipavault",
-      "version": "32.2",
-      "versionDate": "2026-11-29",
-      "size": 202666749,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.2\n\nBuilds:\n👀 TwitchAdblock 0.1.27\n👀 TwitchAdblock 0.1.27 (Glass)\nSteps to access TwitchAdblock settings:\n\n1.) Go to Twitch Settings\n2.) Tap TwitchMods\n✅ Patched\n✅ OpenInTwitch Safari Extension\n\nBuild by: @ipavault\n\n👀 TwitchAdblock by gunnerkidBT\n🔒 Decrypted by @FastDecryptBot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1592.png",
-      "downloadURL": "https://fastsign.dev/d/rrghujys/ipavault/1592-Twitch%2032.2%20%28TwitchAdBlock%200.1.27%29%20Glass.ipa",
+      "developerName": "TubeVault",
+      "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
+      "subtitle": "Mod by gunnerkidBT, Build by IPAVault, with Liquid Glass added.",
+      "localizedDescription": "This is a modded version of Twitch with TwitchAdBlock with widget support. Does not work with sidestore!!\nIn the app, this shows up as 'TwitchMods' open it from the row in your account menu, where every feature below has its own on/off switch.",
+      "tintColor": "#BAA1DE",
       "versions": [
         {
           "version": "32.2",
-          "date": "2026-11-29",
-          "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.2 Builds: 👀 TwitchAdblock 0.1.27 👀 TwitchAdblock 0.1.27 (Glass) Steps to access TwitchAdblock settings: 1.) Go to…",
-          "downloadURL": "https://fastsign.dev/d/rrghujys/ipavault/1592-Twitch%2032.2%20%28TwitchAdBlock%200.1.27%29%20Glass.ipa",
-          "size": 202666749,
-          "minOSVersion": "16.4"
+          "date": "2026-11-27T00:00:00Z",
+          "localizedDescription": "This uses 32.2 version of Twitch.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.2%20(TwitchAdBlock%200.1.27)%20%5B%40ipavault%5D.ipa",
+          "size": 202666749
         }
       ],
-      "subtitle": "Tweaks: PathRedirect, TwitchAdBlock",
-      "tintColor": "#D89BC2",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1592.png",
-      "bundleID": "tv.twitch",
-      "fullDate": "20261129040047",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.2%20(TwitchAdBlock%200.1.27)%20%5B%40ipavault%5D.ipa",
+      "version": "32.2",
+      "size": 202666749
     },
     {
       "name": "TwitchUnblock",
@@ -419,32 +441,26 @@
       "type": 1
     },
     {
-      "name": "Husk",
+      "name": "Husk (v3.4)",
       "bundleIdentifier": "com.husk.app",
-      "developerName": "Leviidev",
-      "version": "3.4",
-      "versionDate": "2026-11-05",
-      "size": 142303569,
-      "minOSVersion": "15.5",
-      "localizedDescription": "Run Android apps on iOS: drop in an APK, tap it, and the Android app opens full-screen on a QEMU guest with hardware-accelerated display and audio. Needs JIT plus a debugger attached at runtime, so it requires a sideloading setup that can provide get-task-allow rather than a plain re-sign.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
-      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "developerName": "TubeVault",
+      "iconURL": "https://repo.ballermc.com/tubevault/Husk-Icon.png",
+      "subtitle": "Mod by Leviidev",
+      "localizedDescription": "Run Android apps and games on your iPhone!\nThis is an open source app that lets you run Android apps and games on iOS using an ARM64 translation layer or full Android emulation via QEMU. Supports APKs, XAPKs, APKMs, controllers, and various game engines. Requires iOS 16.4+ and JIT.",
+      "tintColor": "#10ADEB",
       "versions": [
         {
           "version": "3.4",
-          "date": "2026-11-05",
-          "localizedDescription": "Run Android apps on iOS: drop in an APK, tap it, and the Android app opens full-screen on a QEMU guest with hardware-accelerated display and audio…",
-          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-          "size": 142303569,
-          "minOSVersion": "15.5"
+          "date": "2026-11-04T00:00:00Z",
+          "localizedDescription": "This uses 3.4 version of Husk.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Husk.ipa",
+          "size": 142303569
         }
       ],
-      "subtitle": "Run Android apps on iOS: drop in an APK, tap it, and the Android app opens full-screen on a QEMU guest with hardware-accelerated display and audio…",
-      "tintColor": "#9795D3",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
-      "bundleID": "com.husk.app",
-      "fullDate": "20261105105112",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/Husk.ipa",
+      "version": "3.4",
+      "size": 142303569
     },
     {
       "name": "Apps2Samsung",
