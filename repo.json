@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-01 14:56 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-02 04:26 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -35,9 +35,9 @@
       "versions": [
         {
           "version": "9.2.2",
-          "date": "2026-11-28T07:11:41Z",
-          "size": 133395127,
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
+          "date": "2026-12-01T15:38:41Z",
+          "size": 133326143,
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
           "buildVersion": "920202587",
           "minOSVersion": "16.0"
         }
@@ -63,98 +63,122 @@
           "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
         }
       },
-      "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
+      "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
       "version": "9.2.2",
-      "size": 133395127,
+      "size": 133326143,
       "minOSVersion": "16.0"
     },
     {
       "name": "Taurus (v0.61.0-BETA - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
+      "version": "9.1.90",
+      "versionDate": "2026-12-02",
+      "size": 137188993,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. This works with sidestore!!\nThe Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI.\nRead more here https://github.com/samj-exe/taurus\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "subtitle": "Mod by samj",
-      "localizedDescription": "This is a modded version of Spotify. This works with sidestore!!\nThe Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI.\nRead more here https://github.com/samj-exe/taurus",
-      "tintColor": "#7FD29D",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20%28Taurus%200.61.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "9.1.90",
-          "date": "2026-11-30T00:00:00Z",
-          "localizedDescription": "This uses 9.1.90 version of Spotify.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20(Taurus%200.61.0)%20No%20Plugins.ipa",
-          "size": 137188993
+          "date": "2026-12-02",
+          "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. This works with sidestore!! The Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20%28Taurus%200.61.0%29%20No%20Plugins.ipa",
+          "size": 137188993,
+          "minOSVersion": "16.1"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.1.90%20(Taurus%200.61.0)%20No%20Plugins.ipa",
-      "version": "9.1.90",
-      "size": 137188993
+      "subtitle": "Tweaks: SpotifyAudioProbe, spotifyglass",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261202040114",
+      "type": 1
     },
     {
       "name": "Vitrine v1.0.0-b16 + Pixie v1.4",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
+      "version": "9.1.90",
+      "versionDate": "2026-12-02",
+      "size": 131308654,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This includes both Vitrine v1.0.0-b16 and Pixie Download Manager v1.4.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "subtitle": "Mod by glongq",
-      "localizedDescription": "This is a modded version of Spotify. This includes both Vitrine v1.0.0-b16 and Pixie Download Manager v1.4.",
-      "tintColor": "#7FD29D",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
       "versions": [
         {
           "version": "9.1.90",
-          "date": "2026-11-05T00:00:00Z",
-          "localizedDescription": "This uses 9.1.90 version of Spotify.",
+          "date": "2026-12-02",
+          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This includes both Vitrine v1.0.0-b16 and Pixie Download Manager v1.4.",
           "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
-          "size": 131308654
+          "size": 131308654,
+          "minOSVersion": "16.1"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
-      "version": "9.1.90",
-      "size": 131308654
+      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261202040114",
+      "type": 1
     },
     {
-      "name": "YTPlus/YTLite Cracked (6.0) + Bonus Tweaks - IPAVault",
+      "name": "YTPlus/YTLite Cracked + Bonus Tweaks (6.0 - iOSDecrypted)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
+      "version": "21.47.6",
+      "versionDate": "2026-12-02",
+      "size": 161922757,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tweaks: NoYTPremium, YouGroupSettings, YouPiP, YTABConfig, YTVideoOverlay, YTUHD, DontEatMyContent, YouTubeDislikesReturn, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G.\nBonus Tweaks added by iOSDecrypted.\nBonus Tweaks include: YouPiP, Return YouTube Dislikes, DontEatMyContent, NoYTPremium, YTABConfig, YTUHD, YTVideoOverlay, and Open In YouTube Safari Extension.\nThis IPA file was made by https://t.me/iosdecrypted.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "subtitle": "Cracked by Spy_G. Bonus Tweaks added by IPAVault.",
-      "localizedDescription": "This is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Bonus Tweaks include: YTABConfig, YTweaks, YouPIP, DontEatMyContent, ReturnYouTubeDislike, LowContrastMode, VideoOverlay, YouGetCaption, YouSpeed, YouQuality, YouChooseQuality, YTUHD and Open in YouTube Safari Extension.",
-      "tintColor": "#D68A8A",
+      "downloadURL": "https://repo.ballermc.com/tubevault/%5BTG@i_osd%5DYT_21.47.6_YP.ipa",
       "versions": [
         {
           "version": "21.47.6",
-          "date": "2026-11-23T00:00:00Z",
-          "localizedDescription": "This uses 21.47.6 version of YouTube.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.47.6%20(YTPlus%206.0)%20%5B%40ipavault%5D.ipa",
-          "size": 172567143
+          "date": "2026-12-02",
+          "localizedDescription": "Tweaks: NoYTPremium, YouGroupSettings, YouPiP, YTABConfig, YTVideoOverlay, YTUHD, DontEatMyContent, YouTubeDislikesReturn, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Bonus Tweaks added by iOSDecrypted. Bonus…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/%5BTG@i_osd%5DYT_21.47.6_YP.ipa",
+          "size": 161922757,
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.47.6%20(YTPlus%206.0)%20%5B%40ipavault%5D.ipa",
-      "version": "21.47.6",
-      "size": 172567143
+      "subtitle": "Tweaks: NoYTPremium, YouGroupSettings, YouPiP +6",
+      "tintColor": "#D68A8A",
+      "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261202040114",
+      "type": 1
     },
     {
       "name": "YTMusicUltimate+ (Patched - IPAVault)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
+      "version": "9.46.5",
+      "versionDate": "2026-12-02",
+      "size": 124510678,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "subtitle": "Mod by Mark02-2012, Updated to latest version by IPAVault",
-      "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS",
-      "tintColor": "#D68A8A",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.46.5%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "9.46.5",
-          "date": "2026-11-19T00:00:00Z",
-          "localizedDescription": "This uses 9.46.5 version of YouTube Music.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.46.5%20%5B%40ipavault%5D.ipa",
-          "size": 124510678
+          "date": "2026-12-02",
+          "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks: Return-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.46.5%20%5B@ipavault%5D.ipa",
+          "size": 124510678,
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.46.5%20%5B%40ipavault%5D.ipa",
-      "version": "9.46.5",
-      "size": 124510678
+      "subtitle": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP +2",
+      "tintColor": "#D68A8A",
+      "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261202040114",
+      "type": 1
     },
     {
       "name": "Nuvio",
@@ -220,13 +244,13 @@
       "minOSVersion": "16.0",
       "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.46.0\n\n- Reddit 2026.46.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @Jacks_Apps\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/86617.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/scholars-lounge/86617-RedditDeluxes_2026.46.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/scholars-lounge/86617-RedditDeluxes_2026.46.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.46.0",
           "date": "2026-11-17",
           "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.46.0 - Reddit 2026.46.0 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/scholars-lounge/86617-RedditDeluxes_2026.46.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/scholars-lounge/86617-RedditDeluxes_2026.46.0_Jacks_Apps.ipa",
           "size": 145681819,
           "minOSVersion": "16.0"
         }
@@ -248,13 +272,13 @@
       "minOSVersion": "16.3",
       "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.2 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1587.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "457.0.0",
           "date": "2026-11-28",
           "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0 😍 Updated to Regram 7.2 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
           "size": 330592758,
           "minOSVersion": "16.3"
         }
@@ -276,13 +300,13 @@
       "minOSVersion": "15.0",
       "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1513.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.46",
           "date": "2026-11-23",
           "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
           "size": 291352503,
           "minOSVersion": "15.0"
         }
@@ -298,28 +322,28 @@
       "name": "TikTok (Infinitok 1.0.1)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "@ipavault",
-      "version": "47.9.0",
-      "versionDate": "2026-11-25",
-      "size": 564096777,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: PathRedirect, Infinitok\n\n@ipavault | 🎪 Builds of TikTok 47.9.0\n\n⚠ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok 🎪\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\nInstructions to access gtok Settings:\n\n1.) Open TikTok 🎪\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap gtok settings at the top\n⚠️ Requires an RXTikTok License/Key\nInstructions to access RXTikTok Settings:\n\n1.) Open TikTok 🎪\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap RXTikTok settings under Account\n✅  Patched\n✅  OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🎪 gtok 2.6.1 by @g_tweaks\n🎪 RXTikTok 2.0.4 by @BHTikTokPlusPlus\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1535.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1535-TikTok%2047.9.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "version": "48.0.0",
+      "versionDate": "2026-12-02",
+      "size": 548731232,
+      "minOSVersion": "14.0",
+      "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1615.png",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "47.9.0",
-          "date": "2026-11-25",
-          "localizedDescription": "Tweaks: PathRedirect, Infinitok\n\n@ipavault | 🎪 Builds of TikTok 47.9.0 ⚠ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 🎪 2.) Tap…",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/ipavault/1535-TikTok%2047.9.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
-          "size": 564096777,
-          "minOSVersion": "15.0"
+          "version": "48.0.0",
+          "date": "2026-12-02",
+          "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1) ⚠️ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 2.)…",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "size": 548731232,
+          "minOSVersion": "14.0"
         }
       ],
-      "subtitle": "Tweaks: PathRedirect, Infinitok",
+      "subtitle": "Tweaks: Infinitok",
       "tintColor": "#BA949C",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1535.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1615.png",
       "bundleID": "com.zhiliaoapp.musically",
-      "fullDate": "20261125040059",
+      "fullDate": "20261202040114",
       "type": 1
     },
     {
@@ -384,13 +408,13 @@
       "minOSVersion": "16.0",
       "localizedDescription": "Tweaks: riftyslyfta\n\n@riftysIPAlibrary | Lyfta: Gym Workout Tracker Log\n\nTweak: Premium Unlocked\n\nVersion: 1.169\n\nPatched ✓\n\n@riftysIPAlibrary\n\nAdditional Information ℹ️\n\nMin OS Version: 16.0\nBundle ID: com.lyftaios\nDeveloper: Lindberg Development AS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/9051.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
       "versions": [
         {
           "version": "1.169",
           "date": "2026-11-19",
           "localizedDescription": "Tweaks: riftyslyfta\n\n@riftysIPAlibrary | Lyfta: Gym Workout Tracker Log Tweak: Premium Unlocked Version: 1.169 Patched ✓ @riftysIPAlibrary Additional Information ℹ️ Min…",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
           "size": 73383971,
           "minOSVersion": "16.0"
         }
@@ -406,28 +430,28 @@
       "name": "MyFitnessPal",
       "bundleIdentifier": "com.myfitnesspal.mfp",
       "developerName": "@blatants",
-      "version": "26.46.0",
-      "versionDate": "2026-11-18",
-      "size": 219813653,
+      "version": "26.47.0",
+      "versionDate": "2026-12-02",
+      "size": 220410203,
       "minOSVersion": "18.0",
-      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.46.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13581.png",
-      "downloadURL": "https://fastsign.dev/d/puuwycvw/blatants/13581-MyFitnessPal_Calorie_Counter_v26_46_0_Subscription_Unlocked_blatant.ipa",
+      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.47.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/13864.png",
+      "downloadURL": "https://fastsign.dev/d/5081vxms/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
       "versions": [
         {
-          "version": "26.46.0",
-          "date": "2026-11-18",
-          "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter • Bundle ID: com.myfitnesspal.mfp • Updated to: 26.46.0 • Minimum iOS: 18.0 • Patched • Modifier…",
-          "downloadURL": "https://fastsign.dev/d/puuwycvw/blatants/13581-MyFitnessPal_Calorie_Counter_v26_46_0_Subscription_Unlocked_blatant.ipa",
-          "size": 219813653,
+          "version": "26.47.0",
+          "date": "2026-12-02",
+          "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter • Bundle ID: com.myfitnesspal.mfp • Updated to: 26.47.0 • Minimum iOS: 18.0 • Patched • Modifier…",
+          "downloadURL": "https://fastsign.dev/d/5081vxms/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
+          "size": 220410203,
           "minOSVersion": "18.0"
         }
       ],
       "subtitle": "Subscription unlocked. Some features are server-sided and cannot be accessed",
       "tintColor": "#84A6D4",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13581.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/13864.png",
       "bundleID": "com.myfitnesspal.mfp",
-      "fullDate": "20261118040040",
+      "fullDate": "20261202040114",
       "type": 1
     },
     {
