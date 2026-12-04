@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-03 09:00 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-04 15:56 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -238,28 +238,28 @@
       "name": "Reddit",
       "bundleIdentifier": "com.reddit.Reddit",
       "developerName": "scholars lounge",
-      "version": "2026.48.0",
-      "versionDate": "2026-12-02",
-      "size": 149206221,
+      "version": "2026.48.1",
+      "versionDate": "2026-12-04",
+      "size": 149220032,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.0\n- Reddit 2026.48.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/90059.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/scholars-lounge/90059-RedditDeluxes_2026.48.0_Jacks_Apps.ipa",
+      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1\n- Reddit 2026.48.1\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/90292.png",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
       "versions": [
         {
-          "version": "2026.48.0",
-          "date": "2026-12-02",
-          "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.0 - Reddit 2026.48.0 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/scholars-lounge/90059-RedditDeluxes_2026.48.0_Jacks_Apps.ipa",
-          "size": 149206221,
+          "version": "2026.48.1",
+          "date": "2026-12-04",
+          "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1 - Reddit 2026.48.1 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
+          "size": 149220032,
           "minOSVersion": "16.0"
         }
       ],
       "subtitle": "Tweaks: MoesReddit",
       "tintColor": "#D69F8A",
-      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/90059.png",
+      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/90292.png",
       "bundleID": "com.reddit.Reddit",
-      "fullDate": "20261202210228",
+      "fullDate": "20261204040117",
       "type": 1
     },
     {
@@ -272,13 +272,13 @@
       "minOSVersion": "16.3",
       "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.2 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1587.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "457.0.0",
           "date": "2026-11-28",
           "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0 😍 Updated to Regram 7.2 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1587-Regram%207.2%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
           "size": 330592758,
           "minOSVersion": "16.3"
         }
@@ -300,13 +300,13 @@
       "minOSVersion": "15.0",
       "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1513.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.46",
           "date": "2026-11-23",
           "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
           "size": 291352503,
           "minOSVersion": "15.0"
         }
@@ -328,13 +328,13 @@
       "minOSVersion": "14.0",
       "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1615.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.0.0",
           "date": "2026-12-02",
           "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1) ⚠️ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 2.)…",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
           "size": 548731232,
           "minOSVersion": "14.0"
         }
@@ -347,7 +347,7 @@
       "type": 1
     },
     {
-      "name": "TwitchAdBlock (v0.1.29 - IPAVault) - Patched - Liquid Glass",
+      "name": "TwitchAdBlock (v0.1.30 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
@@ -357,16 +357,16 @@
       "versions": [
         {
           "version": "32.3",
-          "date": "2026-12-02T00:00:00Z",
+          "date": "2026-12-05T00:00:00Z",
           "localizedDescription": "This uses 32.3 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.3%20(TwitchAdBlock%200.1.29)%20%5B%40ipavault%5D.ipa",
-          "size": 204381250
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.3%20(TwitchAdBlock%200.1.30)%20%5B%40ipavault%5D.ipa",
+          "size": 204402075
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.3%20(TwitchAdBlock%200.1.29)%20%5B%40ipavault%5D.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.3%20(TwitchAdBlock%200.1.30)%20%5B%40ipavault%5D.ipa",
       "version": "32.3",
-      "size": 204381250
+      "size": 204402075
     },
     {
       "name": "TwitchUnblock",
@@ -407,13 +407,13 @@
       "minOSVersion": "16.0",
       "localizedDescription": "Tweaks: riftyslyfta\n\n@riftysIPAlibrary | Lyfta: Gym Workout Tracker Log\n\nTweak: Premium Unlocked\n\nVersion: 1.169\n\nPatched ✓\n\n@riftysIPAlibrary\n\nAdditional Information ℹ️\n\nMin OS Version: 16.0\nBundle ID: com.lyftaios\nDeveloper: Lindberg Development AS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/9051.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
       "versions": [
         {
           "version": "1.169",
           "date": "2026-11-19",
           "localizedDescription": "Tweaks: riftyslyfta\n\n@riftysIPAlibrary | Lyfta: Gym Workout Tracker Log Tweak: Premium Unlocked Version: 1.169 Patched ✓ @riftysIPAlibrary Additional Information ℹ️ Min…",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/riftysipalibrary/9051-Lyfta:%20Gym%20Workout%20Tracker%20Log-v1.169-riftysipas.ipa",
           "size": 73383971,
           "minOSVersion": "16.0"
         }
@@ -435,13 +435,13 @@
       "minOSVersion": "18.0",
       "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.47.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/13864.png",
-      "downloadURL": "https://fastsign.dev/d/8ixtqygn/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
+      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
       "versions": [
         {
           "version": "26.47.0",
           "date": "2026-12-02",
           "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter • Bundle ID: com.myfitnesspal.mfp • Updated to: 26.47.0 • Minimum iOS: 18.0 • Patched • Modifier…",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
+          "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13864-MyFitnessPal_Calorie_Counter_v26_47_0_Subscription_Unlocked_blatant.ipa",
           "size": 220410203,
           "minOSVersion": "18.0"
         }
