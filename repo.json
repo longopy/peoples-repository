@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-08 19:30 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-08 20:55 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -69,6 +69,28 @@
       "minOSVersion": "16.0"
     },
     {
+      "name": "Retrine (v1.0.1 Beta 13 - Not Patched) IPAVault",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "TubeVault",
+      "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "subtitle": "Mod by oneulddu, Build by IPAVault",
+      "localizedDescription": "This is a modded version of Spotify. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine",
+      "tintColor": "#7FD29D",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-08T00:00:00Z",
+          "localizedDescription": "This uses 9.2.2 version of Spotify.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b13)%20No%20Plugins.ipa",
+          "size": 127028756
+        }
+      ],
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b13)%20No%20Plugins.ipa",
+      "version": "9.2.2",
+      "size": 127028756
+    },
+    {
       "name": "Taurus (v0.60.5-BETA2) IPAVault - Not Patched",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
@@ -89,34 +111,6 @@
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5(2.00)%20No%20Plugins.ipa",
       "version": "9.2.0",
       "size": 142981706
-    },
-    {
-      "name": "Vitrine v1.0.0-b16 + Pixie v1.4",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "TubeVault",
-      "version": "9.1.90",
-      "versionDate": "2026-12-02",
-      "size": 131308654,
-      "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This includes both Vitrine v1.0.0-b16 and Pixie Download Manager v1.4.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
-      "versions": [
-        {
-          "version": "9.1.90",
-          "date": "2026-12-02",
-          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This includes both Vitrine v1.0.0-b16 and Pixie Download Manager v1.4.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify-9.1.90-Vitrine-b16-Pixie-v1.4.ipa",
-          "size": 131308654,
-          "minOSVersion": "16.1"
-        }
-      ],
-      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
-      "tintColor": "#7FD29D",
-      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "bundleID": "com.spotify.client",
-      "fullDate": "20261202040114",
-      "type": 1
     },
     {
       "name": "YTPlus/YTLite Cracked + Bonus Tweaks (6.0.1 - mrdrvt99)",
@@ -285,31 +279,31 @@
       "type": 1
     },
     {
-      "name": "X (XEnhancer+TWI)",
+      "name": "X (NFB+TWI 7.4.0)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "@ipavault",
-      "version": "12.46",
-      "versionDate": "2026-11-23",
-      "size": 291352503,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1513.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
+      "version": "12.49",
+      "versionDate": "2026-12-03",
+      "size": 286824149,
+      "minOSVersion": "15.4",
+      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49\n\nBuilds:\n📲 X NFB\n📲 X NFB+TWI\n🕊 Twitter Branded NFB\n🕊 Twitter Branded NFB+TWI\nSteps to access NeoFreeBird settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n\nSteps to download videos:\n\n1.) From the timeline, click on the three horizontal dots on the top right-hand corner of any post\n2.) Tap ⬇️ Download media\n3.) Tap the desired resolution\n\nSteps to enable native replying:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Scroll down and tap Labs⚗️\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, click on any post, tap the “Post your reply” text box, type your reply, and click reply\n\nSteps to access Liquid Glass settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Tap Labs ⚗️\n3.) Enable Liquid Glass\n✅ Patched\n✅ OpenInTwitter Safari Extension\n✅ Liquid Glass\n👃 TrollStore users, install this: https://t.me/ipavault/1642?comment=18307\n\nBuild by: @ipavault\n\n🕊 NeoFreeBird 7.4.0 by orionblur (forked from @nyaathea)\n✨ TWIGalaxy 1.14 by @Dens0r\n✨ TWIGalaxy Downloader by @ir_config_pv\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1643.png",
+      "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "12.46",
-          "date": "2026-11-23",
-          "localizedDescription": "Tweaks: XEnhancer, TWIGalaxy\n\nVariant: XEnhancer+TWI",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1513-X%2012.46%20%28XEnhancer+TWI%29%20%5B@ipavault%5D.ipa",
-          "size": 291352503,
-          "minOSVersion": "15.0"
+          "version": "12.49",
+          "date": "2026-12-03",
+          "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49 Builds: 📲 X NFB 📲 X NFB+TWI 🕊 Twitter Branded NFB 🕊 Twitter Branded NFB+TWI Steps to access NeoFreeBird…",
+          "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+          "size": 286824149,
+          "minOSVersion": "15.4"
         }
       ],
-      "subtitle": "Tweaks: XEnhancer, TWIGalaxy",
+      "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit +1",
       "tintColor": "#61AAC7",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1513.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1643.png",
       "bundleID": "com.atebits.Tweetie2",
-      "fullDate": "20261123040059",
+      "fullDate": "20261203040123",
       "type": 1
     },
     {
@@ -390,6 +384,34 @@
       "version": "1.7.3",
       "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/nightly-447/TwitchUnblock.ipa",
       "size": 5059604
+    },
+    {
+      "name": "Lyfta",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "@blatants",
+      "version": "1.171",
+      "versionDate": "2026-12-05",
+      "size": 65884913,
+      "minOSVersion": "16.0",
+      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Reuploaded: 1.172\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/13946.png",
+      "downloadURL": "https://fastsign.dev/d/i712dbgr/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
+      "versions": [
+        {
+          "version": "1.171",
+          "date": "2026-12-05",
+          "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker • Bundle ID: com.lyftaios • Reuploaded: 1.172 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
+          "downloadURL": "https://fastsign.dev/d/i712dbgr/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
+          "size": 65884913,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Subscription unlocked",
+      "tintColor": "#9CBEDC",
+      "icon": "https://fastsign.dev/tg-icon/blatants/13946.png",
+      "bundleID": "com.lyftaios",
+      "fullDate": "20261205040109",
+      "type": 1
     },
     {
       "name": "MyFitnessPal",
