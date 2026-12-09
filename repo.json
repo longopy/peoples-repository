@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-08 20:55 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-09 22:24 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -69,7 +69,7 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "Retrine (v1.0.1 Beta 13 - Not Patched) IPAVault",
+      "name": "Retrine (v1.0.1 Beta 14 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
@@ -79,38 +79,44 @@
       "versions": [
         {
           "version": "9.2.2",
-          "date": "2026-12-08T00:00:00Z",
+          "date": "2026-12-10T00:00:00Z",
           "localizedDescription": "This uses 9.2.2 version of Spotify.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b13)%20No%20Plugins.ipa",
-          "size": 127028756
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b14)%20No%20Plugins.ipa",
+          "size": 127077907
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b13)%20No%20Plugins.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b14)%20No%20Plugins.ipa",
       "version": "9.2.2",
-      "size": 127028756
+      "size": 127077907
     },
     {
       "name": "Taurus (v0.60.5-BETA2) IPAVault - Not Patched",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
+      "version": "9.2.0",
+      "versionDate": "2026-12-09",
+      "size": 142981706,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "subtitle": "Mod by samj, Build by IPAVault, does not work with SideStore or AltStore!!",
-      "localizedDescription": "This is a modded version of Spotify.\nBuild by IPAVault, this does not work with SideStore or AltStore!!\nThe Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI.\nRead more here https://github.com/samj-exe/taurus",
-      "tintColor": "#7FD29D",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5%282.00%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "9.2.0",
-          "date": "2026-12-09T00:00:00Z",
-          "localizedDescription": "This uses 9.2.0 version of Spotify.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5(2.00)%20No%20Plugins.ipa",
-          "size": 142981706
+          "date": "2026-12-09",
+          "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00) ✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings Builds: 📺 Taurus…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5%282.00%29%20No%20Plugins.ipa",
+          "size": 142981706,
+          "minOSVersion": "16.1"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5(2.00)%20No%20Plugins.ipa",
-      "version": "9.2.0",
-      "size": 142981706
+      "subtitle": "Tweaks: SpotifyAudioProbe, spotifyglass",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261209040102",
+      "type": 1
     },
     {
       "name": "YTPlus/YTLite Cracked + Bonus Tweaks (6.0.1 - mrdrvt99)",
@@ -120,7 +126,7 @@
       "versionDate": "2026-12-07",
       "size": 156325581,
       "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G.\nThis includes the following tweaks:\nYouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed, YTNativeShare, Return-YouTube-Dislikes, YTLowConstrastMode, DontEatMyContent, VolumeBoostYT, and Open In YouTube (Safari Extension).\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G.\nThis includes the following tweaks:\nYouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed, YTNativeShare, Return-YouTube-Dislikes, YTLowConstrastMode, DontEatMyContent, VolumeBoostYT, and Open In YouTube (Safari Extension).\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YouTubePlus_21.49.5_6.0.1.ipa",
       "versions": [
@@ -148,7 +154,7 @@
       "versionDate": "2026-12-07",
       "size": 115578383,
       "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.49.2%20%5B@ipavault%5D.ipa",
       "versions": [
@@ -230,15 +236,15 @@
       "versionDate": "2026-12-04",
       "size": 149220032,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1\n- Reddit 2026.48.1\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1\n- Reddit 2026.48.1\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/90292.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/np6h7x0g/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.48.1",
           "date": "2026-12-04",
           "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1 - Reddit 2026.48.1 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/np6h7x0g/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
           "size": 149220032,
           "minOSVersion": "16.0"
         }
@@ -258,15 +264,15 @@
       "versionDate": "2026-12-05",
       "size": 330878379,
       "minOSVersion": "16.3",
-      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.3 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.3 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1676.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "457.0.0",
           "date": "2026-12-05",
           "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0 😍 Updated to Regram 7.3 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
           "size": 330878379,
           "minOSVersion": "16.3"
         }
@@ -286,15 +292,15 @@
       "versionDate": "2026-12-03",
       "size": 286824149,
       "minOSVersion": "15.4",
-      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49\n\nBuilds:\n📲 X NFB\n📲 X NFB+TWI\n🕊 Twitter Branded NFB\n🕊 Twitter Branded NFB+TWI\nSteps to access NeoFreeBird settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n\nSteps to download videos:\n\n1.) From the timeline, click on the three horizontal dots on the top right-hand corner of any post\n2.) Tap ⬇️ Download media\n3.) Tap the desired resolution\n\nSteps to enable native replying:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Scroll down and tap Labs⚗️\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, click on any post, tap the “Post your reply” text box, type your reply, and click reply\n\nSteps to access Liquid Glass settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Tap Labs ⚗️\n3.) Enable Liquid Glass\n✅ Patched\n✅ OpenInTwitter Safari Extension\n✅ Liquid Glass\n👃 TrollStore users, install this: https://t.me/ipavault/1642?comment=18307\n\nBuild by: @ipavault\n\n🕊 NeoFreeBird 7.4.0 by orionblur (forked from @nyaathea)\n✨ TWIGalaxy 1.14 by @Dens0r\n✨ TWIGalaxy Downloader by @ir_config_pv\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49\n\nBuilds:\n📲 X NFB\n📲 X NFB+TWI\n🕊 Twitter Branded NFB\n🕊 Twitter Branded NFB+TWI\nSteps to access NeoFreeBird settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n\nSteps to download videos:\n\n1.) From the timeline, click on the three horizontal dots on the top right-hand corner of any post\n2.) Tap ⬇️ Download media\n3.) Tap the desired resolution\n\nSteps to enable native replying:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Scroll down and tap Labs⚗️\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, click on any post, tap the “Post your reply” text box, type your reply, and click reply\n\nSteps to access Liquid Glass settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Tap Labs ⚗️\n3.) Enable Liquid Glass\n✅ Patched\n✅ OpenInTwitter Safari Extension\n✅ Liquid Glass\n👃 TrollStore users, install this: https://t.me/ipavault/1642?comment=18307\n\nBuild by: @ipavault\n\n🕊 NeoFreeBird 7.4.0 by orionblur (forked from @nyaathea)\n✨ TWIGalaxy 1.14 by @Dens0r\n✨ TWIGalaxy Downloader by @ir_config_pv\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1643.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.49",
           "date": "2026-12-03",
           "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49 Builds: 📲 X NFB 📲 X NFB+TWI 🕊 Twitter Branded NFB 🕊 Twitter Branded NFB+TWI Steps to access NeoFreeBird…",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
           "size": 286824149,
           "minOSVersion": "15.4"
         }
@@ -310,51 +316,57 @@
       "name": "TikTok (Infinitok 1.0.1)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "@ipavault",
-      "version": "48.0.0",
-      "versionDate": "2026-12-02",
-      "size": 548731232,
+      "version": "48.1.0",
+      "versionDate": "2026-12-09",
+      "size": 553012141,
       "minOSVersion": "14.0",
-      "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1615.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.1.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1761.png",
+      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "48.0.0",
-          "date": "2026-12-02",
-          "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.0.0 (Infinitok 1.0.1) ⚠️ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 2.)…",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/ipavault/1615-TikTok%2048.0.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
-          "size": 548731232,
+          "version": "48.1.0",
+          "date": "2026-12-09",
+          "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.1.0 (Infinitok 1.0.1) ⚠️ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 2.)…",
+          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "size": 553012141,
           "minOSVersion": "14.0"
         }
       ],
       "subtitle": "Tweaks: Infinitok",
       "tintColor": "#BA949C",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1615.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1761.png",
       "bundleID": "com.zhiliaoapp.musically",
-      "fullDate": "20261202040114",
+      "fullDate": "20261209040102",
       "type": 1
     },
     {
       "name": "TwitchAdBlock (v0.1.32 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
       "developerName": "TubeVault",
+      "version": "32.4",
+      "versionDate": "2026-12-09",
+      "size": 205950218,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.4\n\nBuilds:\n👀 TwitchAdblock 0.1.32\n👀 TwitchAdblock 0.1.32 (Glass)\nSteps to access TwitchAdblock settings:\n\n1.) Go to Twitch Settings\n2.) Tap TwitchMods\n✅ Patched\n✅ OpenInTwitch Safari Extension\n\nBuild by: @ipavault\n\n👀 TwitchAdblock by gunnerkidBT\n🔒 Decrypted by @FastDecryptBot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
-      "subtitle": "Mod by gunnerkidBT, Build by IPAVault, with Liquid Glass added.",
-      "localizedDescription": "This is a modded version of Twitch with TwitchAdBlock with widget support. Does not work with sidestore!!\nIn the app, this shows up as 'TwitchMods' open it from the row in your account menu, where every feature below has its own on/off switch.",
-      "tintColor": "#BAA1DE",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20%28TwitchAdBlock%200.1.32%29%20Glass.ipa",
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-09T00:00:00Z",
-          "localizedDescription": "This uses 32.4 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.32)%20Glass.ipa",
-          "size": 205950218
+          "date": "2026-12-09",
+          "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.4 Builds: 👀 TwitchAdblock 0.1.32 👀 TwitchAdblock 0.1.32 (Glass) Steps to access TwitchAdblock settings: 1.) Go to…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20%28TwitchAdBlock%200.1.32%29%20Glass.ipa",
+          "size": 205950218,
+          "minOSVersion": "16.4"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.32)%20Glass.ipa",
-      "version": "32.4",
-      "size": 205950218
+      "subtitle": "Tweaks: PathRedirect, TwitchAdBlock",
+      "tintColor": "#BAA1DE",
+      "icon": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
+      "bundleID": "tv.twitch",
+      "fullDate": "20261209040102",
+      "type": 1
     },
     {
       "name": "TwitchUnblock",
@@ -393,15 +405,15 @@
       "versionDate": "2026-12-05",
       "size": 65884913,
       "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Reuploaded: 1.172\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Reuploaded: 1.172\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/13946.png",
-      "downloadURL": "https://fastsign.dev/d/i712dbgr/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
+      "downloadURL": "https://fastsign.dev/d/np6h7x0g/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
       "versions": [
         {
           "version": "1.171",
           "date": "2026-12-05",
           "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker • Bundle ID: com.lyftaios • Reuploaded: 1.172 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://fastsign.dev/d/i712dbgr/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
+          "downloadURL": "https://fastsign.dev/d/np6h7x0g/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
           "size": 65884913,
           "minOSVersion": "16.0"
         }
@@ -417,20 +429,20 @@
       "name": "MyFitnessPal",
       "bundleIdentifier": "com.myfitnesspal.mfp",
       "developerName": "AppTesters IPA Repo",
-      "version": "26.47.0",
-      "versionDate": "2026-12-02",
-      "size": 220410203,
+      "version": "26.49.0",
+      "versionDate": "2026-12-09",
+      "size": 224110081,
       "minOSVersion": "18.0",
-      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.47.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.49.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
         {
-          "version": "26.47.0",
-          "date": "2026-12-02",
-          "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter • Bundle ID: com.myfitnesspal.mfp • Updated to: 26.47.0 • Minimum iOS: 18.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 220410203,
+          "version": "26.49.0",
+          "date": "2026-12-09",
+          "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter • Bundle ID: com.myfitnesspal.mfp • Updated to: 26.49.0 • Minimum iOS: 18.0 • Patched • Modifier…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 224110081,
           "minOSVersion": "18.0"
         }
       ],
@@ -438,7 +450,7 @@
       "tintColor": "#84A6D4",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "bundleID": "com.myfitnesspal.mfp",
-      "fullDate": "20261202040114",
+      "fullDate": "20261209040102",
       "type": 1
     },
     {
@@ -449,7 +461,7 @@
       "versionDate": "2026-06-10",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro_1.0.1o\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Balatro_1.0.1o\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
@@ -504,11 +516,11 @@
       "versions": [
         {
           "version": "3.3.3",
-          "buildVersion": "11634",
+          "buildVersion": "11635",
           "date": "2026-11-19T17:45:00Z",
-          "localizedDescription": "## 📦 v3.3.3-beta: 2026-12-08\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
+          "localizedDescription": "## 📦 v3.3.3-beta: 2026-12-09\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
           "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3-beta/Apps2Samsung-v3.3.3-beta-ios-unsigned.ipa",
-          "size": 45310981,
+          "size": 45326615,
           "minOSVersion": "15.0"
         }
       ],
@@ -519,9 +531,9 @@
         }
       },
       "version": "3.3.3",
-      "versionDescription": "## 📦 v3.3.3-beta: 2026-12-08\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
+      "versionDescription": "## 📦 v3.3.3-beta: 2026-12-09\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
       "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3-beta/Apps2Samsung-v3.3.3-beta-ios-unsigned.ipa",
-      "size": 45310981,
+      "size": 45326615,
       "minOSVersion": "15.0"
     }
   ]
