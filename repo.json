@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-09 22:24 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-11 00:07 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -72,23 +72,29 @@
       "name": "Retrine (v1.0.1 Beta 14 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
+      "version": "9.2.2",
+      "versionDate": "2026-12-10",
+      "size": 127077907,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.2 (Retrine 1.0.1-b14)\n\n✅ Retrine is a GPL-3.0 fork of Vitrine\nBuilds:\n📺 Retrine 1.0.1-b14 (Patched)\n📺 Retrine 1.0.1-b14 (No Plugins)\n⚠ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Retrine settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\n✅ Pixie Download Manager\nRelease Notes\nAny issues? Open an issue on GitHub\n\nBuild by: @ipavault\n\n📺 Retrine by oneulddu (Forked from Vitrine) by MyNameIsJeff \n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "subtitle": "Mod by oneulddu, Build by IPAVault",
-      "localizedDescription": "This is a modded version of Spotify. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine",
-      "tintColor": "#7FD29D",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28Retrine%201.0.1-b14%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "9.2.2",
-          "date": "2026-12-10T00:00:00Z",
-          "localizedDescription": "This uses 9.2.2 version of Spotify.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b14)%20No%20Plugins.ipa",
-          "size": 127077907
+          "date": "2026-12-10",
+          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.2 (Retrine 1.0.1-b14) ✅ Retrine is a GPL-3.0 fork of Vitrine Builds: 📺 Retrine 1.0.1-b14 (Patched) 📺 Retrine…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28Retrine%201.0.1-b14%29%20No%20Plugins.ipa",
+          "size": 127077907,
+          "minOSVersion": "16.1"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20(Retrine%201.0.1-b14)%20No%20Plugins.ipa",
-      "version": "9.2.2",
-      "size": 127077907
+      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261210040059",
+      "type": 1
     },
     {
       "name": "Taurus (v0.60.5-BETA2) IPAVault - Not Patched",
@@ -98,7 +104,7 @@
       "versionDate": "2026-12-09",
       "size": 142981706,
       "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5%282.00%29%20No%20Plugins.ipa",
       "versions": [
@@ -126,7 +132,7 @@
       "versionDate": "2026-12-07",
       "size": 156325581,
       "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G.\nThis includes the following tweaks:\nYouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed, YTNativeShare, Return-YouTube-Dislikes, YTLowConstrastMode, DontEatMyContent, VolumeBoostYT, and Open In YouTube (Safari Extension).\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G.\nThis includes the following tweaks:\nYouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed, YTNativeShare, Return-YouTube-Dislikes, YTLowConstrastMode, DontEatMyContent, VolumeBoostYT, and Open In YouTube (Safari Extension).\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YouTubePlus_21.49.5_6.0.1.ipa",
       "versions": [
@@ -154,7 +160,7 @@
       "versionDate": "2026-12-07",
       "size": 115578383,
       "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\nThis is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.49.2%20%5B@ipavault%5D.ipa",
       "versions": [
@@ -185,13 +191,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "164",
-          "date": "2026-12-07T21:37:59Z",
-          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- [i18n: add French strings for premieres and trailers (#2938)](https://github.com/NuvioMedia/NuvioMobile/pull/2938) @SK-Gits  \r\n- 2c7b813d use the compose calendar icons in the ios nav bar @tapframe  \r\n- [Update Hungarian translation (calendar, still watching, addon order) (#2910)](https://github.com/NuvioMedia/NuvioMobile/pull/2910) @emgeje  \r\n- b280b484 fix(ios): keep landscape content clear of the dynamic island @tapframe  \r\n- cf4d2bd4 fix(calendar): move the ios view toggle into the nav bar @tapframe  \r\n- [fix(debrid): stop false \"link expired\" on hint miss (#2915)](https://github.com/NuvioMedia/NuvioMobile/pull/2915) @rjshrjndrn  \r\n- [i18n(vi): update latest Vietnamese strings (#2918)](https://github.com/NuvioMedia/NuvioMobile/pull/2918) @blueocean2308  \r\n- e728f4e9 fix(calendar): keep pinned dates below the ios nav bar @tapframe  \r\n- c6e378b5 feat(calendar): add compact landscape layout for phones @tapframe  \r\n- d5e0e58a feat(calendar): add landscape and tablet layout @tapframe  \r\n- [fix(extractor): update media3 extractor for empty out-of-band tx3g cue fix (#2932)](https://github.com/NuvioMedia/NuvioMobile/pull/2932) @halibiram  \r\n- [i18n: align French punctuation and add calendar strings (#2909)](https://github.com/NuvioMedia/NuvioMobile/pull/2909) @SK-Gits  \r\n- [Add missing Slovak translations (#2931)](https://github.com/NuvioMedia/NuvioMobile/pull/2931) @mmsw91  \r\n- [feat(trailers): play addon trailer streams with direct urls (#2771)](https://github.com/NuvioMedia/NuvioMobile/pull/2771) @skoruppa  \r\n- [fix(player): preload next episode sources before the post-credits skip button (#2928)](https://github.com/NuvioMedia/NuvioMobile/pull/2928) @skoruppa  \r\n- [fix(reorder): keep the dragged row in place when rows collapse (#2927)](https://github.com/NuvioMedia/NuvioMobile/pull/2927) @skoruppa  \r\n- [fix(premieres): tighten premiere matching and add a premieres setting (#2926)](https://github.com/NuvioMedia/NuvioMobile/pull/2926) @skoruppa  \r\n- [fix: fall back to lower-priority meta addons when series metadata lacks episodes (#2925)](https://github.com/NuvioMedia/NuvioMobile/pull/2925) @mvanhorn  \r\n- [fix(i18n): add the missing Italian Calendar and settings strings (#2912)](https://github.com/NuvioMedia/NuvioMobile/pull/2912) @WhiteGiso  \r\n- [fix(android): prevent Arabic tab label clipping in the floating navigation bar (#2911)](https://github.com/NuvioMedia/NuvioMobile/pull/2911) @i7xre  \r\n- [fix(usenet): sync result ordering and same-name series checks with NuvioTV (#2916)](https://github.com/NuvioMedia/NuvioMobile/pull/2916) @kernexshadow  \r\n- [Update the Usenet engine to replace NNTP connections a provider cut (#2880)](https://github.com/NuvioMedia/NuvioMobile/pull/2880) @kernexshadow  \r\n- [fix(player): resume MDBList and Simkl movies on the stream's duration (#2902)](https://github.com/NuvioMedia/NuvioMobile/pull/2902) @kernexshadow  \r\n- [fix(addons): send the Nuvio identity on iOS (#2906)](https://github.com/NuvioMedia/NuvioMobile/pull/2906) @WhiteGiso  \r\n- [i18n(tr): complete Turkish translations for all resource files (#2898)](https://github.com/NuvioMedia/NuvioMobile/pull/2898) @halibiram  \r\n- [i18n(el): sync the Greek locale with 1.1.0-beta.5 (Usenet, audio sync, calendar, night mode, still watching) (#2897)](https://github.com/NuvioMedia/NuvioMobile/pull/2897) @nosvasedis  \r\n- [fix(player): resume inline video when the app returns before picture in picture starts (#2895)](https://github.com/NuvioMedia/NuvioMobile/pull/2895) @ram130  \r\n- [fix(player): fill the half-open Duo play tile like the brightness and volume tiles (#2892)](https://github.com/NuvioMedia/NuvioMobile/pull/2892) @ram130  \r\n- [Set brightness on the screen the player window is on (fix for iPhone Duo) (#2890)](https://github.com/NuvioMedia/NuvioMobile/pull/2890) @ram130  \r\n",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
-          "size": 86012361,
-          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530",
+          "version": "1.1.0-beta.7",
+          "buildVersion": "165",
+          "date": "2026-12-10T16:18:20Z",
+          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- 33564e2a fix(ios): move the floating header library button to the native toolbar @tapframe  \r\n- [fix(downloads): download media server streams from the server's original file (#2944)](https://github.com/NuvioMedia/NuvioMobile/pull/2944) @skoruppa  \r\n- [feat(home): mark poster cards that are in the library (#2940)](https://github.com/NuvioMedia/NuvioMobile/pull/2940) @skoruppa  \r\n- [Built-in Usenet on iOS Full (#2872)](https://github.com/NuvioMedia/NuvioMobile/pull/2872) @kernexshadow  \r\n",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+          "size": 90968450,
+          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4",
           "minOSVersion": "16.1"
         }
       ],
@@ -201,32 +207,38 @@
           "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
         }
       },
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
-      "version": "1.1.0-beta.6",
-      "size": 86012361,
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+      "version": "1.1.0-beta.7",
+      "size": 90968450,
       "minOSVersion": "16.1"
     },
     {
-      "name": "Unbound 1.13.0 (Discord 357.0 - TestFlight)",
-      "bundleIdentifier": "com.hammerandchisel.discord.testflight",
+      "name": "Unbound 1.13.2 (Discord 357.0) - IPAVault - Patched",
+      "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "TubeVault",
+      "version": "357.0",
+      "versionDate": "2026-12-10",
+      "size": 120594577,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Tweaks: Unbound\n\n@ipavault | 💰 Discord 357.0 (Unbound 1.3.2/1.13.2)\n\nInstructions to access Unbound Settings:\n\n1.) Open Discord 💰\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings ⚙️ on the tab bar\n4.) Unbound settings are at the top of the Settings page\n✅ OpenInDiscord Safari Extension\n✅ Patched\nMore Info\n\nBuild by: @ipavault\n\n💰 Unbound by Unbound Team\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "subtitle": "Mod by marioparaschiv",
-      "localizedDescription": "This is modded Discord TestFlight with Unbound 1.13.0 Injected.\nBuilt on Discord's TestFlight, beta and alpha. Expect breakage.\nRead more about the mod here: https://unbound.rip/",
-      "tintColor": "#AEB2E2",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20357.0%20%28Unbound%201.13.2%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "357.0",
-          "date": "2026-11-29T00:00:00Z",
-          "localizedDescription": "This uses version 357.0 of Discord TestFlight Build with Unbound 1.13.0 injected.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
-          "size": 105907762
+          "date": "2026-12-10",
+          "localizedDescription": "Tweaks: Unbound\n\n@ipavault | 💰 Discord 357.0 (Unbound 1.3.2/1.13.2) Instructions to access Unbound Settings: 1.) Open Discord 💰 2.) Tap your Profile Picture on the…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20357.0%20%28Unbound%201.13.2%29%20%5B@ipavault%5D.ipa",
+          "size": 120594577,
+          "minOSVersion": "16.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
-      "version": "357.0",
-      "size": 105907762
+      "subtitle": "Tweaks: Unbound",
+      "tintColor": "#AEB2E2",
+      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261210040059",
+      "type": 1
     },
     {
       "name": "Reddit",
@@ -236,15 +248,15 @@
       "versionDate": "2026-12-04",
       "size": 149220032,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1\n- Reddit 2026.48.1\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1\n- Reddit 2026.48.1\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/90292.png",
-      "downloadURL": "https://fastsign.dev/d/np6h7x0g/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/vts7cfcg/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.48.1",
           "date": "2026-12-04",
           "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.48.1 - Reddit 2026.48.1 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/np6h7x0g/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/vts7cfcg/scholars-lounge/90292-RedditDeluxes_2026.48.1_Jacks_Apps.ipa",
           "size": 149220032,
           "minOSVersion": "16.0"
         }
@@ -264,15 +276,15 @@
       "versionDate": "2026-12-05",
       "size": 330878379,
       "minOSVersion": "16.3",
-      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.3 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0\n\n😍 Updated to Regram 7.3 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1676.png",
-      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+      "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "457.0.0",
           "date": "2026-12-05",
           "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 457.0.0 😍 Updated to Regram 7.3 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
+          "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1676-Regram%207.3%20%28IG%20457.0.0%29%20No%20Plugins.ipa",
           "size": 330878379,
           "minOSVersion": "16.3"
         }
@@ -288,28 +300,28 @@
       "name": "X (NFB+TWI 7.4.0)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "@ipavault",
-      "version": "12.49",
-      "versionDate": "2026-12-03",
-      "size": 286824149,
+      "version": "12.51",
+      "versionDate": "2026-12-10",
+      "size": 267199517,
       "minOSVersion": "15.4",
-      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49\n\nBuilds:\n📲 X NFB\n📲 X NFB+TWI\n🕊 Twitter Branded NFB\n🕊 Twitter Branded NFB+TWI\nSteps to access NeoFreeBird settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n\nSteps to download videos:\n\n1.) From the timeline, click on the three horizontal dots on the top right-hand corner of any post\n2.) Tap ⬇️ Download media\n3.) Tap the desired resolution\n\nSteps to enable native replying:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Scroll down and tap Labs⚗️\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, click on any post, tap the “Post your reply” text box, type your reply, and click reply\n\nSteps to access Liquid Glass settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Tap Labs ⚗️\n3.) Enable Liquid Glass\n✅ Patched\n✅ OpenInTwitter Safari Extension\n✅ Liquid Glass\n👃 TrollStore users, install this: https://t.me/ipavault/1642?comment=18307\n\nBuild by: @ipavault\n\n🕊 NeoFreeBird 7.4.0 by orionblur (forked from @nyaathea)\n✨ TWIGalaxy 1.14 by @Dens0r\n✨ TWIGalaxy Downloader by @ir_config_pv\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1643.png",
-      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.51\n\nBuilds:\n📲 X NFB\n📲 X NFB+TWI\n🕊 Twitter Branded NFB\n🕊 Twitter Branded NFB+TWI\nSteps to access NeoFreeBird settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n\nSteps to download videos:\n\n1.) From the timeline, click on the three horizontal dots on the top right-hand corner of any post\n2.) Tap ⬇️ Download media\n3.) Tap the desired resolution\n\nSteps to enable native replying:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Scroll down and tap Labs⚗️\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, click on any post, tap the “Post your reply” text box, type your reply, and click reply\n\nSteps to access Liquid Glass settings:\n\n1.) Press and hold the 📲 or 🕊 icon at the top\n2.) Tap Labs ⚗️\n3.) Enable Liquid Glass\n✅ Patched\n✅ OpenInTwitter Safari Extension\n✅ Liquid Glass\n👃 TrollStore users, install this: https://t.me/ipavault/1795?comment=19784\n\nBuild by: @ipavault\n\n🕊 NeoFreeBird 7.4.0 by orionblur (forked from @nyaathea)\n✨ TWIGalaxy 1.14 by @Dens0r\n✨ TWIGalaxy Downloader by @ir_config_pv\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1796.png",
+      "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1796-X%2012.51%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "12.49",
-          "date": "2026-12-03",
-          "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.49 Builds: 📲 X NFB 📲 X NFB+TWI 🕊 Twitter Branded NFB 🕊 Twitter Branded NFB+TWI Steps to access NeoFreeBird…",
-          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
-          "size": 286824149,
+          "version": "12.51",
+          "date": "2026-12-10",
+          "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\n@ipavault | Builds of 📲🕊 X/Twitter 12.51 Builds: 📲 X NFB 📲 X NFB+TWI 🕊 Twitter Branded NFB 🕊 Twitter Branded NFB+TWI Steps to access NeoFreeBird…",
+          "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1796-X%2012.51%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+          "size": 267199517,
           "minOSVersion": "15.4"
         }
       ],
       "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit +1",
       "tintColor": "#61AAC7",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1643.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1796.png",
       "bundleID": "com.atebits.Tweetie2",
-      "fullDate": "20261203040123",
+      "fullDate": "20261210040059",
       "type": 1
     },
     {
@@ -320,15 +332,15 @@
       "versionDate": "2026-12-09",
       "size": 553012141,
       "minOSVersion": "14.0",
-      "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.1.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.1.0 (Infinitok 1.0.1)\n\n⚠️ Clean install recommended if crashes\nInstructions to access Infinitok Settings:\n\n1.) Open TikTok\n2.) Tap the Profile👤icon on the tab bar\n3.) Tap the Three Horizontal Lines 🏁 menu bar on the top right-hand corner\n4.) Tap Settings and Privacy ⚙️\n5.) Tap ♾️ Infinitok settings under Account\n✅ Patched\n✅ OpenInTikTok Safari Extension\n\nBuild by: @ipavault\n\nCredits:\n🎪 Infinitok 1.0.1 by Mod4\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1761.png",
-      "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.1.0",
           "date": "2026-12-09",
           "localizedDescription": "Tweaks: Infinitok\n\n@ipavault | 🎪 TikTok 48.1.0 (Infinitok 1.0.1) ⚠️ Clean install recommended if crashes Instructions to access Infinitok Settings: 1.) Open TikTok 2.)…",
-          "downloadURL": "https://fastsign.dev/d/np6h7x0g/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
           "size": 553012141,
           "minOSVersion": "14.0"
         }
@@ -348,7 +360,7 @@
       "versionDate": "2026-12-09",
       "size": 205950218,
       "minOSVersion": "16.4",
-      "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.4\n\nBuilds:\n👀 TwitchAdblock 0.1.32\n👀 TwitchAdblock 0.1.32 (Glass)\nSteps to access TwitchAdblock settings:\n\n1.) Go to Twitch Settings\n2.) Tap TwitchMods\n✅ Patched\n✅ OpenInTwitch Safari Extension\n\nBuild by: @ipavault\n\n👀 TwitchAdblock by gunnerkidBT\n🔒 Decrypted by @FastDecryptBot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\n@ipavault | 👀 Builds of Twitch 32.4\n\nBuilds:\n👀 TwitchAdblock 0.1.32\n👀 TwitchAdblock 0.1.32 (Glass)\nSteps to access TwitchAdblock settings:\n\n1.) Go to Twitch Settings\n2.) Tap TwitchMods\n✅ Patched\n✅ OpenInTwitch Safari Extension\n\nBuild by: @ipavault\n\n👀 TwitchAdblock by gunnerkidBT\n🔒 Decrypted by @FastDecryptBot\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20%28TwitchAdBlock%200.1.32%29%20Glass.ipa",
       "versions": [
@@ -399,31 +411,20 @@
     },
     {
       "name": "Lyfta",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "@blatants",
-      "version": "1.171",
-      "versionDate": "2026-12-05",
-      "size": 65884913,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Reuploaded: 1.172\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13946.png",
-      "downloadURL": "https://fastsign.dev/d/np6h7x0g/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
-      "versions": [
-        {
-          "version": "1.171",
-          "date": "2026-12-05",
-          "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker • Bundle ID: com.lyftaios • Reuploaded: 1.172 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://fastsign.dev/d/np6h7x0g/blatants/13946-Lyfta_Gym_&_Workout_Tracker_v1_172_Subscription_Unlocked_blatant.ipa",
-          "size": 65884913,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "#9CBEDC",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13946.png",
+      "type": 1,
       "bundleID": "com.lyftaios",
-      "fullDate": "20261205040109",
-      "type": 1
+      "bundleIdentifier": "com.lyftaios",
+      "version": "1.173",
+      "versionDate": "2026-12-10",
+      "fullDate": "20261210130344",
+      "size": 67963189,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "tintColor": "#9CBEDC"
     },
     {
       "name": "MyFitnessPal",
@@ -433,7 +434,7 @@
       "versionDate": "2026-12-09",
       "size": 224110081,
       "minOSVersion": "18.0",
-      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.49.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "@blatants | MyFitnessPal: Calorie Counter\n\n• Bundle ID: com.myfitnesspal.mfp\n• Updated to: 26.49.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nSome features are server-sided and cannot be accessed.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -461,7 +462,7 @@
       "versionDate": "2026-06-10",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro_1.0.1o\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Balatro_1.0.1o\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
