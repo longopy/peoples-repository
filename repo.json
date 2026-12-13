@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-12 23:04 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-13 22:50 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -69,23 +69,23 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "Retrine (v1.0.1 Beta 16 - Not Patched) IPAVault",
+      "name": "Retrine (v1.0.2 Beta 1 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
-      "version": "9.2.2",
-      "versionDate": "2026-12-12",
-      "size": 127662901,
+      "version": "9.2.6",
+      "versionDate": "2026-12-13",
+      "size": 156280369,
       "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.2 (Retrine 1.0.1)\n\n✅ Retrine is a GPL-3.0 fork of Vitrine\nBuilds:\n📺 Retrine 1.0.1 (Patched)\n📺 Retrine 1.0.1 (No Plugins)\n⚠ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Retrine settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\n✅ Pixie Download Manager\nRelease Notes\nAny issues? Open an issue on GitHub\n\nBuild by: @ipavault\n\n📺 Retrine by oneulddu (Forked from Vitrine) by MyNameIsJeff \n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28Retrine%201.0.1-b16%29%20No%20Plugins.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b1%29%20No%20Plugins.ipa",
       "versions": [
         {
-          "version": "9.2.2",
-          "date": "2026-12-12",
-          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.2 (Retrine 1.0.1) ✅ Retrine is a GPL-3.0 fork of Vitrine Builds: 📺 Retrine 1.0.1 (Patched) 📺 Retrine 1.0.1 (No…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.2%20%28Retrine%201.0.1-b16%29%20No%20Plugins.ipa",
-          "size": 127662901,
+          "version": "9.2.6",
+          "date": "2026-12-13",
+          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This works with sidestore!! Retrine is a fork of Vitrine by oneulddu. Read more here…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b1%29%20No%20Plugins.ipa",
+          "size": 156280369,
           "minOSVersion": "16.1"
         }
       ],
@@ -93,7 +93,7 @@
       "tintColor": "#7FD29D",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "bundleID": "com.spotify.client",
-      "fullDate": "20261212040204",
+      "fullDate": "20261213040212",
       "type": 1
     },
     {
@@ -104,7 +104,7 @@
       "versionDate": "2026-12-09",
       "size": 142981706,
       "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5%282.00%29%20No%20Plugins.ipa",
       "versions": [
@@ -125,54 +125,48 @@
       "type": 1
     },
     {
-      "name": "YTPlus/YTLite Cracked + Bonus Tweaks (6.0.1 - mrdrvt99)",
+      "name": "YTPlus/YTLite Cracked (6.0.1) - IPAVault - Patched",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
-      "version": "21.49.5",
-      "versionDate": "2026-12-07",
-      "size": 156325581,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G.\nThis includes the following tweaks:\nYouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed, YTNativeShare, Return-YouTube-Dislikes, YTLowConstrastMode, DontEatMyContent, VolumeBoostYT, and Open In YouTube (Safari Extension).\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/YouTubePlus_21.49.5_6.0.1.ipa",
+      "subtitle": "Cracked by itzzace0 (Epic0001). This is updated by IPAVault to use the latest version of YouTube, with plugin/widget support.",
+      "localizedDescription": "This is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with plugin/widget support.",
+      "tintColor": "#D68A8A",
       "versions": [
         {
-          "version": "21.49.5",
-          "date": "2026-12-07",
-          "localizedDescription": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn, VolumeBoostYT, YouGetCaption, YouGroupSettings, YouChooseQuality, YouPiP, YouQuality, YTABConfig, YTHoldForSpeed, YTLite +3\n\nCracked by Spy_G. This includes the following tweaks: YouPiP, YTweaks, YTABConfig, YouQuality, YouChooseQuality, YouGetCaption, YTHoldForSpeed…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YouTubePlus_21.49.5_6.0.1.ipa",
-          "size": 156325581,
-          "minOSVersion": "17.0"
+          "version": "21.50.4",
+          "date": "2026-12-15T00:00:00Z",
+          "localizedDescription": "This uses 21.50.4 version of YouTube.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20(YTPlus%206.0.1%20base)%20%5B%40ipavault%5D.ipa",
+          "size": 174721335
         }
       ],
-      "subtitle": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn +12",
-      "tintColor": "#D68A8A",
-      "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "bundleID": "com.google.ios.youtube",
-      "fullDate": "20261207155538",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20(YTPlus%206.0.1%20base)%20%5B%40ipavault%5D.ipa",
+      "version": "21.50.4",
+      "size": 174721335
     },
     {
       "name": "YTMusicUltimate+ (Patched - IPAVault)",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "TubeVault",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "subtitle": "Mod by Mark02-2012, Updated to latest version by IPAVault",
+      "subtitle": "Mod by Mark02-2012, Updated to latest version of YouTube Music by IPAVault",
       "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS",
       "tintColor": "#D68A8A",
       "versions": [
         {
-          "version": "9.49.2",
-          "date": "2026-12-07T00:00:00Z",
-          "localizedDescription": "This uses 9.49.2 version of YouTube Music.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.49.2%20%5B%40ipavault%5D.ipa",
-          "size": 115578383
+          "version": "9.50.2",
+          "date": "2026-12-14T00:00:00Z",
+          "localizedDescription": "This uses 9.50.2 version of YouTube Music.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.50.2%20%5B%40ipavault%5D.ipa",
+          "size": 126231232
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.49.2%20%5B%40ipavault%5D.ipa",
-      "version": "9.49.2",
-      "size": 115578383
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.50.2%20%5B%40ipavault%5D.ipa",
+      "version": "9.50.2",
+      "size": 126231232
     },
     {
       "name": "Nuvio",
@@ -185,13 +179,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.0-beta.7",
-          "buildVersion": "165",
-          "date": "2026-12-10T16:18:20Z",
-          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- 33564e2a fix(ios): move the floating header library button to the native toolbar @tapframe  \r\n- [fix(downloads): download media server streams from the server's original file (#2944)](https://github.com/NuvioMedia/NuvioMobile/pull/2944) @skoruppa  \r\n- [feat(home): mark poster cards that are in the library (#2940)](https://github.com/NuvioMedia/NuvioMobile/pull/2940) @skoruppa  \r\n- [Built-in Usenet on iOS Full (#2872)](https://github.com/NuvioMedia/NuvioMobile/pull/2872) @kernexshadow  \r\n",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
-          "size": 90968450,
-          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4",
+          "version": "1.1.0-beta.8",
+          "buildVersion": "166",
+          "date": "2026-12-13T11:53:38Z",
+          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- a44d11fc feat(app): add animated splash screen @tapframe  \r\n- [Download torrent streams for offline playback (#2945)](https://github.com/NuvioMedia/NuvioMobile/pull/2945) @skoruppa  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#2999)](https://github.com/NuvioMedia/NuvioMobile/pull/2999) @jhojhocraazy  \r\n- [i18n(vi): update latest Vietnamese strings (#3001)](https://github.com/NuvioMedia/NuvioMobile/pull/3001) @blueocean2308  \r\n- [i18n: add French strings for catalogs and last profile (#2997)](https://github.com/NuvioMedia/NuvioMobile/pull/2997) @SK-Gits  \r\n- [Update Hungarian translation (catalogs settings, remember last profile) (#2996)](https://github.com/NuvioMedia/NuvioMobile/pull/2996) @emgeje  \r\n- [fix(streams): match badge filters with the system regex engine on iOS (#2993)](https://github.com/NuvioMedia/NuvioMobile/pull/2993) @kernexshadow  \r\n- [fix(streams): show addon results before badge matching finishes (#2992)](https://github.com/NuvioMedia/NuvioMobile/pull/2992) @kernexshadow  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#2980)](https://github.com/NuvioMedia/NuvioMobile/pull/2980) @jhojhocraazy  \r\n- [fix(ios): update MPVKit for live DASH playback (#2983)](https://github.com/NuvioMedia/NuvioMobile/pull/2983) @WhiteGiso  \r\n- [fix(library): library badge on Simkl dropped titles and inside the library (#2973)](https://github.com/NuvioMedia/NuvioMobile/pull/2973) @skoruppa  \r\n- [feat(settings): move catalogs and collections to Content & Discovery (#2979)](https://github.com/NuvioMedia/NuvioMobile/pull/2979) @skoruppa  \r\n- [fix(home): use short air-date badge on Continue Watching poster cards (#2978)](https://github.com/NuvioMedia/NuvioMobile/pull/2978) @Alr67  \r\n- [l10n(ar): shorten profile tab label (#2977)](https://github.com/NuvioMedia/NuvioMobile/pull/2977) @i7xre  \r\n- b727960d raise ios release timeout @tapframe  \r\n- [fix(subtitles): correct RTL BiDi rendering, visual-order repair, and built-in track sessions (#2949)](https://github.com/NuvioMedia/NuvioMobile/pull/2949) @halibiram  \r\n- [i18n(vi): update strings.xml and strings_usenet.xml (#2970)](https://github.com/NuvioMedia/NuvioMobile/pull/2970) @blueocean2308  \r\n- [fix(player): resume without showing the first frame on Android (#2968)](https://github.com/NuvioMedia/NuvioMobile/pull/2968) @skoruppa  \r\n- [fix(details): preserve Back when reopening the current movie (#2967)](https://github.com/NuvioMedia/NuvioMobile/pull/2967) @DAnaeto  \r\n- [fix(profiles): remember the last profile when it is locked (#2966)](https://github.com/NuvioMedia/NuvioMobile/pull/2966) @mvanhorn  \r\n- [fix(autosync): don't reject exact-match subtitles on dense MKVs without cue durations (#2960)](https://github.com/NuvioMedia/NuvioMobile/pull/2960) @DavidVamaiotu  \r\n- [i18n: add French strings for library badge and Usenet license (#2959)](https://github.com/NuvioMedia/NuvioMobile/pull/2959) @SK-Gits  \r\n- [Update Hungarian translation (library badge, iOS Usenet license) (#2958)](https://github.com/NuvioMedia/NuvioMobile/pull/2958) @emgeje  \r\n- [i18n(zh): Update Traditional Chinese Transcription (#2957)](https://github.com/NuvioMedia/NuvioMobile/pull/2957) @raymondlo88  \r\n- [Make episodic behaviour consistent across content types (#2952)](https://github.com/NuvioMedia/NuvioMobile/pull/2952) @stefanosiano  \r\n- [fix(player): ignore outro timestamps that start after the end of the file (#2947)](https://github.com/NuvioMedia/NuvioMobile/pull/2947) @skoruppa  \r\n- [Use the font's line height in text subtitles (#2946)](https://github.com/NuvioMedia/NuvioMobile/pull/2946) @skoruppa  \r\n- [perf(subtitles): bump nuvio-libass to v0.0.17 (#2943)](https://github.com/NuvioMedia/NuvioMobile/pull/2943) @skoruppa  \r\n- [Focus the tapped Next Up episode in Details (#2886)](https://github.com/NuvioMedia/NuvioMobile/pull/2886) @DAnaeto  \r\n- [fix(details): load episode ratings straight from SeriesGraph (#2884)](https://github.com/NuvioMedia/NuvioMobile/pull/2884) @skoruppa  \r\n- [Prevent primary profile overwrite after a failed profile read (#2856)](https://github.com/NuvioMedia/NuvioMobile/pull/2856) @DAnaeto  \r\n- [Prevent incomplete resumed iOS downloads from completing (#2855)](https://github.com/NuvioMedia/NuvioMobile/pull/2855) @DAnaeto  \r\n- [fix(sync): push setting changes that land in storage after their state (#2838)](https://github.com/NuvioMedia/NuvioMobile/pull/2838) @skoruppa  \r\n- [fix(details): keep RTL synopsis toggle in bounds with both arrows (#2087)](https://github.com/NuvioMedia/NuvioMobile/pull/2087) @muzii9  \r\n",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
+          "size": 92384695,
+          "sha256": "5f80d55895c9d0c4e1b5acaded894f56e1019f903cb8bb87cd475d657ec472b9",
           "minOSVersion": "16.1"
         }
       ],
@@ -201,9 +195,9 @@
           "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
         }
       },
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
-      "version": "1.1.0-beta.7",
-      "size": 90968450,
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
+      "version": "1.1.0-beta.8",
+      "size": 92384695,
       "minOSVersion": "16.1"
     },
     {
@@ -214,7 +208,7 @@
       "versionDate": "2026-12-12",
       "size": 120298415,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: Unbound\n\nThis is modded Discord with Unbound 1.13.2 Injected, on the latest version of the Discord App Store build.\nRead more about the mod here: https://unbound.rip/\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: Unbound\n\nThis is modded Discord with Unbound 1.13.2 Injected, on the latest version of the Discord App Store build.\nRead more about the mod here: https://unbound.rip/\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.2%20-%20Discord%20357.1-App%20Store%5Btg@tubevault%5D.ipa",
       "versions": [
@@ -242,15 +236,15 @@
       "versionDate": "2026-12-12",
       "size": 149592621,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0\n- Reddit 2026.49.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0\n- Reddit 2026.49.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91318.png",
-      "downloadURL": "https://fastsign.dev/d/3qizhdzf/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.49.0",
           "date": "2026-12-12",
           "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0 - Reddit 2026.49.0 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/3qizhdzf/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
           "size": 149592621,
           "minOSVersion": "16.0"
         }
@@ -270,15 +264,15 @@
       "versionDate": "2026-12-12",
       "size": 338868691,
       "minOSVersion": "16.3",
-      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0\n\n😍 Updated to Regram 7.4 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0\n\n😍 Updated to Regram 7.4 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1817.png",
-      "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
+      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "458.0.0",
           "date": "2026-12-12",
           "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0 😍 Updated to Regram 7.4 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
+          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
           "size": 338868691,
           "minOSVersion": "16.3"
         }
@@ -298,15 +292,15 @@
       "versionDate": "2026-12-11",
       "size": 267165820,
       "minOSVersion": "15.4",
-      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music, politics: whatever you're into, the conversation starts here, raw and unfiltered.\n\nIt's also a place to be heard. Post your take on the day's news, go live, and grow an audience for whatever you create. Millions of people come to X every day to find out what's happening and talk about it.\n\n\nWHAT YOU CAN DO ON X\n\n- Follow breaking news – Get news from around the world before it hits the headlines, with real-time updates on trending topics and viral conversations.\n- Post to a global community – Share your thoughts, photos, and videos. Join millions of users shaping public dialogue across social, cultural, and political conversations.\n- Ask Grok – Grok is the AI assistant powered by X's real-time data. Ask Grok to summarize trending news, explain videos, or give you more context about posts. Grok also powers the photo and video editing tools in the app.\n- Create original videos – The built-in Video Editor and Recorder lets you shoot, add multi-language captions, apply green screen effects, and post pro-level content directly in the app.\n- Go live on video – Stream a concert, a live game, or your thoughts on a hot topic, and keep your audience engaged with enhanced livestream tools.\n- Watch video and podcasts – From live breaking news and sports clips to podcasts and gaming sessions up to 3 hours long. Many of the world's leading voices in comedy, gaming, podcasting, and politics share their content on X.\n- Host live audio with Spaces – Spaces is X's audio feature for hosting discussions, holding interviews, or starting your next live podcast.\n- Message privately – Connect and chat with friends, followers, customers, or collaborators through Direct Messages.\n- Pin Custom Timelines – Custom Timelines are Grok-powered topic feeds you can pin for the topics you follow most.\n- Turn on Priority Notifications – Priority Notifications surface your key interactions first.\n- Open your History tab – The History tab is one unified place for your bookmarks, likes, videos, and articles.\n- Subscribe to X Premium – X Premium unlocks a blue checkmark, boosted visibility, prioritized replies, fewer ads, longer videos, and post editing. It also gives you creator revenue sharing and the ability to offer exclusive content to subscribers.\n\nWHO X IS FOR\n\nX is for people who follow breaking news and live events in real time, for sports, tech, music, and politics fans, for creators and podcasters who stream and create original video content for an audience, and for anyone building a community around gaming, entertainment, crypto, entrepreneurship, or tech.\n\nWHY X?\n\nIn a world of constant change, X is your real-time source to stay ahead of the curve, connect with people, explore diverse perspectives, and create standout content. From breaking live news and trending memes to top podcasts, live streams, and original videos from your favorite creators, X brings it all together in one powerful social experience.\n\nPrivacy Policy: https://x.com/privacy\nTerms and Conditions: https://x.com/tos\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music, politics: whatever you're into, the conversation starts here, raw and unfiltered.\n\nIt's also a place to be heard. Post your take on the day's news, go live, and grow an audience for whatever you create. Millions of people come to X every day to find out what's happening and talk about it.\n\n\nWHAT YOU CAN DO ON X\n\n- Follow breaking news – Get news from around the world before it hits the headlines, with real-time updates on trending topics and viral conversations.\n- Post to a global community – Share your thoughts, photos, and videos. Join millions of users shaping public dialogue across social, cultural, and political conversations.\n- Ask Grok – Grok is the AI assistant powered by X's real-time data. Ask Grok to summarize trending news, explain videos, or give you more context about posts. Grok also powers the photo and video editing tools in the app.\n- Create original videos – The built-in Video Editor and Recorder lets you shoot, add multi-language captions, apply green screen effects, and post pro-level content directly in the app.\n- Go live on video – Stream a concert, a live game, or your thoughts on a hot topic, and keep your audience engaged with enhanced livestream tools.\n- Watch video and podcasts – From live breaking news and sports clips to podcasts and gaming sessions up to 3 hours long. Many of the world's leading voices in comedy, gaming, podcasting, and politics share their content on X.\n- Host live audio with Spaces – Spaces is X's audio feature for hosting discussions, holding interviews, or starting your next live podcast.\n- Message privately – Connect and chat with friends, followers, customers, or collaborators through Direct Messages.\n- Pin Custom Timelines – Custom Timelines are Grok-powered topic feeds you can pin for the topics you follow most.\n- Turn on Priority Notifications – Priority Notifications surface your key interactions first.\n- Open your History tab – The History tab is one unified place for your bookmarks, likes, videos, and articles.\n- Subscribe to X Premium – X Premium unlocks a blue checkmark, boosted visibility, prioritized replies, fewer ads, longer videos, and post editing. It also gives you creator revenue sharing and the ability to offer exclusive content to subscribers.\n\nWHO X IS FOR\n\nX is for people who follow breaking news and live events in real time, for sports, tech, music, and politics fans, for creators and podcasters who stream and create original video content for an audience, and for anyone building a community around gaming, entertainment, crypto, entrepreneurship, or tech.\n\nWHY X?\n\nIn a world of constant change, X is your real-time source to stay ahead of the curve, connect with people, explore diverse perspectives, and create standout content. From breaking live news and trending memes to top podcasts, live streams, and original videos from your favorite creators, X brings it all together in one powerful social experience.\n\nPrivacy Policy: https://x.com/privacy\nTerms and Conditions: https://x.com/tos\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1809.png",
-      "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.51",
           "date": "2026-12-11",
           "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music…",
-          "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
           "size": 267165820,
           "minOSVersion": "15.4"
         }
@@ -326,15 +320,15 @@
       "versionDate": "2026-12-09",
       "size": 553012141,
       "minOSVersion": "14.0",
-      "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over a billion people come to TikTok to share what they love, learn new things, and find ideas that make everyday life more interesting.\n\nYour experience on TikTok is built around what you're into, not who you know. Just watch, like, and scroll to discover videos, creators, and communities you are delighted to discover. From quick recipes to game highlights, fashion tips to music and trending sounds, your For You feed reflects your current interests and changes based on what surprises and inspires you.\n\nCreating is simple. Capture and post everyday moments and turn them into something special with easy editing tools, effects, sounds, and music. Use our free library of sounds and music in your videos, plus filters and creative tools that help your content stand out. On TikTok, anyone can create, and ideas that inspire pick up momentum.\n\nTikTok is also where discovery becomes part of your everyday life. Find creators to follow, new ideas to try, and products you will love from small businesses and brands around the world. TikTok offers more than 50 preset safety and privacy features, from private accounts and content filters to screen time tools and Family Pairing, so you can choose an experience that works for you. TikTok provides extra support for teens and families on the app, letting you set time and content preferences that feel right for your family. \n\n■ Personalized discovery\nA For You feed that learns what you enjoy. Discover videos, creators, LIVE streams, shopping, and communities based on what you watch, like, and share.\n■ Entertainment, learning, and everything in between\nComedy, gaming, DIY, beauty, sports, music, lifestyle, education, and more. Find content that makes you laugh, think, and try something new.\n■ Simple, powerful creation tools\nRecord in clips, pause and resume, trim and merge, add text and stickers, and fine tune your video without leaving the app.\n■ Sounds, music, and effects\nUse our free library of sounds and music in your videos, plus filters, effects, and creative tools that help you express yourself and make your videos stand out.\n■ A global community of creators\nFollow your favorite creators and discover new voices every day. Share your own story or support the people who inspire you.\n■ Discover and shop with TikTok Shop\nExplore trending products, exclusive deals, and seamless shopping experiences inspired by creators and brands you love, all in one place. Shop directly from videos, LIVE, and the Shop tab, track your orders, and enjoy a safe, secure shopping experience.\n■ Go LIVE and connect in real time\nStart a LIVE to chat with your community, share moments as they happen, and unlock special features and benefits where available.\n■ Tools to shape your experience\nUse more than 50 safety and privacy features, from private accounts and content filters to screen time tools, Family Pairing, and other controls, to choose how TikTok works for you and your family.\n\nReady to see what you discover next? Download TikTok to start watching, creating, and exploring your world in a new way.\n\nNote: If you subscribe via Apple, payment will be charged to App Store Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period at the rate of the selected plan. Subscriptions and auto-renewal may be managed by going to Account Settings after purchase.\n\nLearn more about our safety tools, resources, and policies at the TikTok Safety Center: https://www.tiktok.com/safety/en\n\nTerms of Service:\nhttps://www.tiktok.com/legal/terms-of-service\nPrivacy Policy:\nhttps://www.tiktok.com/legal/privacy-policy\nFeedback?\nContact us at https://www.tiktok.com/legal/report/feedback or tweet us @tiktok_us\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over a billion people come to TikTok to share what they love, learn new things, and find ideas that make everyday life more interesting.\n\nYour experience on TikTok is built around what you're into, not who you know. Just watch, like, and scroll to discover videos, creators, and communities you are delighted to discover. From quick recipes to game highlights, fashion tips to music and trending sounds, your For You feed reflects your current interests and changes based on what surprises and inspires you.\n\nCreating is simple. Capture and post everyday moments and turn them into something special with easy editing tools, effects, sounds, and music. Use our free library of sounds and music in your videos, plus filters and creative tools that help your content stand out. On TikTok, anyone can create, and ideas that inspire pick up momentum.\n\nTikTok is also where discovery becomes part of your everyday life. Find creators to follow, new ideas to try, and products you will love from small businesses and brands around the world. TikTok offers more than 50 preset safety and privacy features, from private accounts and content filters to screen time tools and Family Pairing, so you can choose an experience that works for you. TikTok provides extra support for teens and families on the app, letting you set time and content preferences that feel right for your family. \n\n■ Personalized discovery\nA For You feed that learns what you enjoy. Discover videos, creators, LIVE streams, shopping, and communities based on what you watch, like, and share.\n■ Entertainment, learning, and everything in between\nComedy, gaming, DIY, beauty, sports, music, lifestyle, education, and more. Find content that makes you laugh, think, and try something new.\n■ Simple, powerful creation tools\nRecord in clips, pause and resume, trim and merge, add text and stickers, and fine tune your video without leaving the app.\n■ Sounds, music, and effects\nUse our free library of sounds and music in your videos, plus filters, effects, and creative tools that help you express yourself and make your videos stand out.\n■ A global community of creators\nFollow your favorite creators and discover new voices every day. Share your own story or support the people who inspire you.\n■ Discover and shop with TikTok Shop\nExplore trending products, exclusive deals, and seamless shopping experiences inspired by creators and brands you love, all in one place. Shop directly from videos, LIVE, and the Shop tab, track your orders, and enjoy a safe, secure shopping experience.\n■ Go LIVE and connect in real time\nStart a LIVE to chat with your community, share moments as they happen, and unlock special features and benefits where available.\n■ Tools to shape your experience\nUse more than 50 safety and privacy features, from private accounts and content filters to screen time tools, Family Pairing, and other controls, to choose how TikTok works for you and your family.\n\nReady to see what you discover next? Download TikTok to start watching, creating, and exploring your world in a new way.\n\nNote: If you subscribe via Apple, payment will be charged to App Store Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period at the rate of the selected plan. Subscriptions and auto-renewal may be managed by going to Account Settings after purchase.\n\nLearn more about our safety tools, resources, and policies at the TikTok Safety Center: https://www.tiktok.com/safety/en\n\nTerms of Service:\nhttps://www.tiktok.com/legal/terms-of-service\nPrivacy Policy:\nhttps://www.tiktok.com/legal/privacy-policy\nFeedback?\nContact us at https://www.tiktok.com/legal/report/feedback or tweet us @tiktok_us\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1761.png",
-      "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.1.0",
           "date": "2026-12-09",
           "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over…",
-          "downloadURL": "https://fastsign.dev/d/3qizhdzf/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
           "size": 553012141,
           "minOSVersion": "14.0"
         }
@@ -347,32 +341,26 @@
       "type": 1
     },
     {
-      "name": "TwitchAdBlock (v0.1.32 - IPAVault) - Patched - Liquid Glass",
+      "name": "TwitchAdBlock (v0.1.33 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
       "developerName": "TubeVault",
-      "version": "32.4",
-      "versionDate": "2026-12-09",
-      "size": 205950218,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\nTwitch is where thousands of communities come together for our favorite streamers, for the games we love, for the lulz, for each other, for whatever. Download Twitch and join millions enjoying live games, music, sports, esports, podcasts, cooking shows, IRL streams, and whatever else crosses our community’s wonderfully absurd minds. We’ll see you in chat.\n\nHere’s a convenient list of other awesome things about Twitch:\n\nEveryone is “about” community. We actually are one: Whatever you nerd out about, you can find your people on Twitch. \nGive support, get support: Find new streamers and subscribe to your favorites. Plus,  unlock exclusive perks for your support. \nStart your own channel: The Twitch app is one of the easiest ways to start streaming. Just create an account, go live directly from the app, and bring people together around whatever you’re passionate about. \nYou never know what you’ll find: Popular games are always live, but so are music festivals, rocket launches, street tours of Tokyo, and goat yoga. Yes, really. \nDark mode: Y’all love this one. Black and purple have never looked this good together.\n\nTwitch's Terms of Service are available at https://www.twitch.tv/p/legal/terms-of-service/\nFor feedback and assistance, please visit our Support Center: https://help.twitch.tv\n \nPlease note: This app features Nielsen’s proprietary measurement software which contributes to market research, like Nielsen’s TV Ratings. Please see http://priv-policy.imrworldwide.com/priv/mobile/us/en/optout.html for more information\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20%28TwitchAdBlock%200.1.32%29%20Glass.ipa",
+      "subtitle": "Mod by gunnerkidBT, Build by IPAVault, with Liquid Glass added.",
+      "localizedDescription": "This is a modded version of Twitch with TwitchAdBlock with widget support. Does not work with sidestore!!\nIn the app, this shows up as 'TwitchMods' open it from the row in your account menu, where every feature below has its own on/off switch.",
+      "tintColor": "#BAA1DE",
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-09",
-          "localizedDescription": "Tweaks: PathRedirect, TwitchAdBlock\n\nTwitch is where thousands of communities come together for our favorite streamers, for the games we love, for the lulz, for each other, for…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20%28TwitchAdBlock%200.1.32%29%20Glass.ipa",
-          "size": 205950218,
-          "minOSVersion": "16.4"
+          "date": "2026-12-14T00:00:00Z",
+          "localizedDescription": "This uses 32.4 version of Twitch.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.33)%20Glass.ipa",
+          "size": 206025659
         }
       ],
-      "subtitle": "Tweaks: PathRedirect, TwitchAdBlock",
-      "tintColor": "#BAA1DE",
-      "icon": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
-      "bundleID": "tv.twitch",
-      "fullDate": "20261209040102",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.33)%20Glass.ipa",
+      "version": "32.4",
+      "size": 206025659
     },
     {
       "name": "TwitchUnblock",
@@ -407,28 +395,28 @@
       "name": "Lyfta",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "AppTesters IPA Repo",
-      "version": "1.173",
-      "versionDate": "2026-12-11",
-      "size": 67963189,
+      "version": "1.174",
+      "versionDate": "2026-12-13",
+      "size": 68292912,
       "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Updated to: 1.173\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
         {
-          "version": "1.173",
-          "date": "2026-12-11",
-          "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker • Bundle ID: com.lyftaios • Updated to: 1.173 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 67963189,
+          "version": "1.174",
+          "date": "2026-12-13",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 68292912,
           "minOSVersion": "16.0"
         }
       ],
-      "subtitle": "Subscription unlocked",
+      "subtitle": "Injected with Subscription Unlocked",
       "tintColor": "#9CBEDC",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
       "bundleID": "com.lyftaios",
-      "fullDate": "20261211040147",
+      "fullDate": "20261213040212",
       "type": 1
     },
     {
@@ -439,7 +427,7 @@
       "versionDate": "2026-12-09",
       "size": 224110081,
       "minOSVersion": "18.0",
-      "localizedDescription": "Achieve your nutrition, calorie, macro & fitness goals with MyFitnessPal – the AI-powered food & fitness tracker with everything you need. Join the millions of users who've created over 100 billion food logs and counting! Calories, macros, food, workouts – track it all in one place with one of the most comprehensive health, nutrition & fitness tracking apps available. Now with a built-in AI nutrition Coach for personalized guidance based on your goals and history. Plus GLP-1 journey support - log doses and set reminders.\n\nCreate personalized fitness & nutrition goals, build better habits around food, nutrition & calorie tracking and monitor your water intake. Download the app & start your free Premium trial today. With MyFitnessPal, you get food inspiration, an intermittent fasting tracker, science backed nutrition, and powerful fitness logging tools. MyFitnessPal is the #1 nutrition, macro & calorie tracking app in the U.S. – as featured in the New York Times, Forbes, the Today Show & U.S. News & World Report.\n\nMore than a calorie tracker & food journal – MyFitnessPal is an AI-powered health, nutrition & fitness platform built to help you track macros, monitor nutrition progress & crush your fitness goals.\n\nNEW FEATURE: AI COACH\n■ Nutrition insights tailored to your goals, habits, and logging history\n■ Guidance to find what you need in the app, faster\n\nNEW FEATURE: GLP-1 TRACKING\n■ Log & track how you feel on your GLP-1 medications to spot patterns in your symptoms & side effects.\n■ Stick to your schedule with custom reminders for your GLP-1 medication\n■ Build healthy habits that actually stick with simple nutrition & medication for tracking your GLP-1 journey\n\nTRACK FOOD, CALORIES & MACROS WITH AI\n■ Log meals effortlessly from 20.5M+ foods, including restaurant dishes – nutrition & calorie tracking made simple\n■ Full nutrition & macro tracker breakdown – carbs, fat & protein – with custom targets for macros, protein, sodium, fiber & more\n■ Stay hydrated with the built-in water tracker\n\nFITNESS TRACKING, WORKOUTS & PROGRESS\n■ Log workouts & steps to monitor health, nutrition & calorie burn\n■ Track calories, macros, nutrition stats & health insights at a glance or dive deep into the details\n■ See how fitness activity, nutrition & diet affect your daily calorie goals\n■ Wear OS support – calorie tracker, water tracker & macro tracker on your wrist. Add complications to the home screen for faster logging and the tile for tracking nutrients at a glance\n\nPERSONALIZED FITNESS PLANS & NUTRITION TOOLS\n■ Customize calorie, nutrition & fitness goals – weight loss, gain, maintenance, or performance\n■ Personalized nutrition & health dashboard – stats all in one place\n■ Save meals & recipes for quick calorie, nutrition & macro logging\n■ Streamlined meal planner to simplify nutrition tracking & hit your calorie & macro targets\n■ Connect 40+ fitness trackers, smartwatches & health apps via one unified nutrition & fitness ecosystem\n■ Find friends & motivation in the MyFitnessPal community\n\nPREMIUM\n■ Faster nutrition, calorie & macro tracking with barcode scan, meal scan & voice logging\n■ Customized macro, calorie & nutrition goals tailored to your fitness targets\n■ Ad-free logging with built-in nutrition insights & calorie & macro progress comparisons\n■ Net Carbs Mode – track net carbs across all food, nutrition & macro logs for keto and low-carb diets\n\nPREMIUM PLUS\n■ All Premium features, including barcode scanning, now paired with full nutrition-focused meal planning\n■ Personalized meal plans, integrated grocery delivery & smart calorie, nutrition & macro tracking tools\n■ 1500+ healthy recipes tailored to your calorie, macro, nutrition & fitness goals\n\nMyFitnessPal is the leading health and fitness tracking app to help you conquer your calorie, nutrition & fitness goals.\n\nView our terms & conditions and privacy policy:\nhttps://www.myfitnesspal.com/terms-of-service\nhttps://www.myfitnesspal.com/privacy-policy\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Achieve your nutrition, calorie, macro & fitness goals with MyFitnessPal – the AI-powered food & fitness tracker with everything you need. Join the millions of users who've created over 100 billion food logs and counting! Calories, macros, food, workouts – track it all in one place with one of the most comprehensive health, nutrition & fitness tracking apps available. Now with a built-in AI nutrition Coach for personalized guidance based on your goals and history. Plus GLP-1 journey support - log doses and set reminders.\n\nCreate personalized fitness & nutrition goals, build better habits around food, nutrition & calorie tracking and monitor your water intake. Download the app & start your free Premium trial today. With MyFitnessPal, you get food inspiration, an intermittent fasting tracker, science backed nutrition, and powerful fitness logging tools. MyFitnessPal is the #1 nutrition, macro & calorie tracking app in the U.S. – as featured in the New York Times, Forbes, the Today Show & U.S. News & World Report.\n\nMore than a calorie tracker & food journal – MyFitnessPal is an AI-powered health, nutrition & fitness platform built to help you track macros, monitor nutrition progress & crush your fitness goals.\n\nNEW FEATURE: AI COACH\n■ Nutrition insights tailored to your goals, habits, and logging history\n■ Guidance to find what you need in the app, faster\n\nNEW FEATURE: GLP-1 TRACKING\n■ Log & track how you feel on your GLP-1 medications to spot patterns in your symptoms & side effects.\n■ Stick to your schedule with custom reminders for your GLP-1 medication\n■ Build healthy habits that actually stick with simple nutrition & medication for tracking your GLP-1 journey\n\nTRACK FOOD, CALORIES & MACROS WITH AI\n■ Log meals effortlessly from 20.5M+ foods, including restaurant dishes – nutrition & calorie tracking made simple\n■ Full nutrition & macro tracker breakdown – carbs, fat & protein – with custom targets for macros, protein, sodium, fiber & more\n■ Stay hydrated with the built-in water tracker\n\nFITNESS TRACKING, WORKOUTS & PROGRESS\n■ Log workouts & steps to monitor health, nutrition & calorie burn\n■ Track calories, macros, nutrition stats & health insights at a glance or dive deep into the details\n■ See how fitness activity, nutrition & diet affect your daily calorie goals\n■ Wear OS support – calorie tracker, water tracker & macro tracker on your wrist. Add complications to the home screen for faster logging and the tile for tracking nutrients at a glance\n\nPERSONALIZED FITNESS PLANS & NUTRITION TOOLS\n■ Customize calorie, nutrition & fitness goals – weight loss, gain, maintenance, or performance\n■ Personalized nutrition & health dashboard – stats all in one place\n■ Save meals & recipes for quick calorie, nutrition & macro logging\n■ Streamlined meal planner to simplify nutrition tracking & hit your calorie & macro targets\n■ Connect 40+ fitness trackers, smartwatches & health apps via one unified nutrition & fitness ecosystem\n■ Find friends & motivation in the MyFitnessPal community\n\nPREMIUM\n■ Faster nutrition, calorie & macro tracking with barcode scan, meal scan & voice logging\n■ Customized macro, calorie & nutrition goals tailored to your fitness targets\n■ Ad-free logging with built-in nutrition insights & calorie & macro progress comparisons\n■ Net Carbs Mode – track net carbs across all food, nutrition & macro logs for keto and low-carb diets\n\nPREMIUM PLUS\n■ All Premium features, including barcode scanning, now paired with full nutrition-focused meal planning\n■ Personalized meal plans, integrated grocery delivery & smart calorie, nutrition & macro tracking tools\n■ 1500+ healthy recipes tailored to your calorie, macro, nutrition & fitness goals\n\nMyFitnessPal is the leading health and fitness tracking app to help you conquer your calorie, nutrition & fitness goals.\n\nView our terms & conditions and privacy policy:\nhttps://www.myfitnesspal.com/terms-of-service\nhttps://www.myfitnesspal.com/privacy-policy\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -467,7 +455,7 @@
       "versionDate": "2026-06-10",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro_1.0.1o\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "Balatro_1.0.1o\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [

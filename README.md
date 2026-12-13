@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/AltStore-LiveContainer-007AFF" alt="AltStore and LiveContainer">
   </p>
   <p>
-    <img alt="Last updated December 12, 2026 at 23:04 UTC" src="https://img.shields.io/badge/updated-2026--12--12%2023%3A04%20UTC-2ea44f">
+    <img alt="Last updated December 13, 2026 at 22:50 UTC" src="https://img.shields.io/badge/updated-2026--12--13%2022%3A50%20UTC-2ea44f">
   </p>
  </p>
  </div>
