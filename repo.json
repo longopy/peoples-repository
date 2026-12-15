@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-13 22:50 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-15 03:35 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -69,23 +69,23 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "Retrine (v1.0.2 Beta 1 - Not Patched) IPAVault",
+      "name": "Retrine (v1.0.2 Beta 2 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
       "version": "9.2.6",
-      "versionDate": "2026-12-13",
-      "size": 156280369,
+      "versionDate": "2026-12-14",
+      "size": 156276068,
       "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.6 (Retrine 1.0.2-b2)\n\n✅ Retrine is a GPL-3.0 fork of Vitrine\nBuilds:\n📺 Retrine 1.0.2-b2 (Patched)\n📺 Retrine 1.0.2-b2 (No Plugins)\n⚠ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Retrine settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\n✅ Pixie Download Manager\nRelease Notes\nAny issues? Open an issue on GitHub\n\nBuild by: @ipavault\n\n📺 Retrine by oneulddu (Forked from Vitrine) by MyNameIsJeff \n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b1%29%20No%20Plugins.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b2%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "9.2.6",
-          "date": "2026-12-13",
-          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\nThis is a modded version of Spotify. This works with sidestore!! Retrine is a fork of Vitrine by oneulddu. Read more here…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b1%29%20No%20Plugins.ipa",
-          "size": 156280369,
+          "date": "2026-12-14",
+          "localizedDescription": "Tweaks: spotifyglass, SpotifyAudioProbe\n\n@ipavault | 📺 Builds of Spotify 9.2.6 (Retrine 1.0.2-b2) ✅ Retrine is a GPL-3.0 fork of Vitrine Builds: 📺 Retrine 1.0.2-b2 (Patched) 📺 Retrine…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.6%20%28Retrine%201.0.2-b2%29%20No%20Plugins.ipa",
+          "size": 156276068,
           "minOSVersion": "16.1"
         }
       ],
@@ -93,7 +93,7 @@
       "tintColor": "#7FD29D",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "bundleID": "com.spotify.client",
-      "fullDate": "20261213040212",
+      "fullDate": "20261214040212",
       "type": 1
     },
     {
@@ -104,7 +104,7 @@
       "versionDate": "2026-12-09",
       "size": 142981706,
       "minOSVersion": "16.1",
-      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\n@ipavault | 📺 Builds of Spotify 9.2.0 Taurus 0.60.5(2.00)\n\n✅ Ad blocking, Offline Listening (Pixie), and Spotify Premium settings\nBuilds:\n📺 Taurus (Patched)\n📺 Taurus (No Plugins)\n⚠️ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠️ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Taurus settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture 👤 on the top corner\n3.) Tap Taurus Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\nSteps to Download Songs:\n\n1.) Play the song you want to download. Tap the Download button. If that doesn't work, follow steps 2-5\n2) Press and hold the Home tab bar to Open Taurus settings\n3.) Tap on Downloads\n4.) Tap Download current track\n5.) Once downloaded, a green downloaded icon 📥 appears next to the song\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n📺 Taurus by samj-exe (Forked from Chroma.pw) by skopevoj\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.0%20Taurus%200.60.5%282.00%29%20No%20Plugins.ipa",
       "versions": [
@@ -128,45 +128,57 @@
       "name": "YTPlus/YTLite Cracked (6.0.1) - IPAVault - Patched",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
+      "version": "21.50.4",
+      "versionDate": "2026-12-14",
+      "size": 174721335,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality, YTABConfig, YTVideoOverlay, YouGroupSettings, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with plugin/widget support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "subtitle": "Cracked by itzzace0 (Epic0001). This is updated by IPAVault to use the latest version of YouTube, with plugin/widget support.",
-      "localizedDescription": "This is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with plugin/widget support.",
-      "tintColor": "#D68A8A",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20%28YTPlus%206.0.1%20base%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-15T00:00:00Z",
-          "localizedDescription": "This uses 21.50.4 version of YouTube.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20(YTPlus%206.0.1%20base)%20%5B%40ipavault%5D.ipa",
-          "size": 174721335
+          "date": "2026-12-14",
+          "localizedDescription": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality, YTABConfig, YTVideoOverlay, YouGroupSettings, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20%28YTPlus%206.0.1%20base%29%20%5B@ipavault%5D.ipa",
+          "size": 174721335,
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20(YTPlus%206.0.1%20base)%20%5B%40ipavault%5D.ipa",
-      "version": "21.50.4",
-      "size": 174721335
+      "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4",
+      "tintColor": "#D68A8A",
+      "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261214040212",
+      "type": 1
     },
     {
       "name": "YTMusicUltimate+ (Patched - IPAVault)",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "TubeVault",
+      "version": "9.50.2",
+      "versionDate": "2026-12-14",
+      "size": 126231232,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\n@ipavault | 🎵 Builds of YouTube Music 9.50.2\n\nBuilds:\n🎵 YTMUltimate+ (MaxMusic)\n🎵 YTMUltimate+ (MaxMusic) No PIP\nAdded Tweaks: \n\n✅ReturnYouTubeMusicDislike\n✅YTMABConfig\n✅YouMusicPIP (NOT in No PIP build)\n✅VolumeBoostYT\nInstructions to Download Music:\n\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the ⬇️ Downloads icon on the bottom tab bar\n6.) Swipe from right-to-left on the song you want to save\n7.) Tap the blue share icon ⬆️ to save the song\n✅ Patched\n\nBuild by: @ipavault\n\n🎵 YTMUltimate 2.4.1 by @dvntm\n⬇️ Updated Downloader by Mark02-2012\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "subtitle": "Mod by Mark02-2012, Updated to latest version of YouTube Music by IPAVault",
-      "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, VolumeBoostYT, YouMusicPiP, and New Downloading mod by Mark02-2012. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS",
-      "tintColor": "#D68A8A",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "9.50.2",
-          "date": "2026-12-14T00:00:00Z",
-          "localizedDescription": "This uses 9.50.2 version of YouTube Music.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.50.2%20%5B%40ipavault%5D.ipa",
-          "size": 126231232
+          "date": "2026-12-14",
+          "localizedDescription": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP, YTMABConfig, YTMusicUltimate\n\n@ipavault | 🎵 Builds of YouTube Music 9.50.2 Builds: 🎵 YTMUltimate+ (MaxMusic) 🎵 YTMUltimate+ (MaxMusic) No PIP Added Tweaks…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
+          "size": 126231232,
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate%2B%209.50.2%20%5B%40ipavault%5D.ipa",
-      "version": "9.50.2",
-      "size": 126231232
+      "subtitle": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP +2",
+      "tintColor": "#D68A8A",
+      "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+      "bundleID": "com.google.ios.youtubemusic",
+      "fullDate": "20261214040212",
+      "type": 1
     },
     {
       "name": "Nuvio",
@@ -208,7 +220,7 @@
       "versionDate": "2026-12-12",
       "size": 120298415,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: Unbound\n\nThis is modded Discord with Unbound 1.13.2 Injected, on the latest version of the Discord App Store build.\nRead more about the mod here: https://unbound.rip/\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: Unbound\n\nThis is modded Discord with Unbound 1.13.2 Injected, on the latest version of the Discord App Store build.\nRead more about the mod here: https://unbound.rip/\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.2%20-%20Discord%20357.1-App%20Store%5Btg@tubevault%5D.ipa",
       "versions": [
@@ -236,15 +248,15 @@
       "versionDate": "2026-12-12",
       "size": 149592621,
       "minOSVersion": "16.0",
-      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0\n- Reddit 2026.49.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0\n- Reddit 2026.49.0\n- RedditFilter (MoeReddit) hold 3 fingers down to get the menu\n- redditColorComments\n- OledKeyboard\n- RedditSideloadFix\n- Patch already included\n\nMade by @JacksCracks\nApp decrypted by @eeveedecrypterbot\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91318.png",
-      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/1y8952k7/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.49.0",
           "date": "2026-12-12",
           "localizedDescription": "Tweaks: MoesReddit\n\nscholars lounge | RedditDeluxe 2026.49.0 - Reddit 2026.49.0 - RedditFilter (MoeReddit) hold 3 fingers down to get the menu - redditColorComments…",
-          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/1y8952k7/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
           "size": 149592621,
           "minOSVersion": "16.0"
         }
@@ -257,31 +269,31 @@
       "type": 1
     },
     {
-      "name": "Instagram (Regram 7.4 · no plugins)",
+      "name": "Instagram (Regram 7.4.1 · no plugins)",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "@ipavault",
       "version": "458.0.0",
-      "versionDate": "2026-12-12",
-      "size": 338868691,
+      "versionDate": "2026-12-14",
+      "size": 350731982,
       "minOSVersion": "16.3",
-      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0\n\n😍 Updated to Regram 7.4 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1817.png",
-      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
+      "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0\n\n😍 Updated to Regram 7.4.1 cracked\n⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate \n⚠️ Use 😍 Regram No Plugins build if you use SideStore/AltStore/Sideloadly\n✅ OpenInRegram Safari Extension\n\nBuild by: @ipavault\n\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1854.png",
+      "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1854-Regram%207.4.1%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "458.0.0",
-          "date": "2026-12-12",
-          "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0 😍 Updated to Regram 7.4 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
-          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1817-Regram%207.4%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
-          "size": 338868691,
+          "date": "2026-12-14",
+          "localizedDescription": "Tweaks: Regram\n\n@ipavault | 😍 Builds of Instagram 458.0.0 😍 Updated to Regram 7.4.1 cracked ⚠️ Use 😍 Regram build if you use Feather and a Paid Certificate ⚠️ Use 😍…",
+          "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1854-Regram%207.4.1%20%28IG%20458.0.0%29%20No%20Plugins.ipa",
+          "size": 350731982,
           "minOSVersion": "16.3"
         }
       ],
       "subtitle": "Tweaks: Regram",
       "tintColor": "#D382BD",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1817.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/1854.png",
       "bundleID": "com.burbn.instagram",
-      "fullDate": "20261212040204",
+      "fullDate": "20261214040212",
       "type": 1
     },
     {
@@ -292,15 +304,15 @@
       "versionDate": "2026-12-11",
       "size": 267165820,
       "minOSVersion": "15.4",
-      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music, politics: whatever you're into, the conversation starts here, raw and unfiltered.\n\nIt's also a place to be heard. Post your take on the day's news, go live, and grow an audience for whatever you create. Millions of people come to X every day to find out what's happening and talk about it.\n\n\nWHAT YOU CAN DO ON X\n\n- Follow breaking news – Get news from around the world before it hits the headlines, with real-time updates on trending topics and viral conversations.\n- Post to a global community – Share your thoughts, photos, and videos. Join millions of users shaping public dialogue across social, cultural, and political conversations.\n- Ask Grok – Grok is the AI assistant powered by X's real-time data. Ask Grok to summarize trending news, explain videos, or give you more context about posts. Grok also powers the photo and video editing tools in the app.\n- Create original videos – The built-in Video Editor and Recorder lets you shoot, add multi-language captions, apply green screen effects, and post pro-level content directly in the app.\n- Go live on video – Stream a concert, a live game, or your thoughts on a hot topic, and keep your audience engaged with enhanced livestream tools.\n- Watch video and podcasts – From live breaking news and sports clips to podcasts and gaming sessions up to 3 hours long. Many of the world's leading voices in comedy, gaming, podcasting, and politics share their content on X.\n- Host live audio with Spaces – Spaces is X's audio feature for hosting discussions, holding interviews, or starting your next live podcast.\n- Message privately – Connect and chat with friends, followers, customers, or collaborators through Direct Messages.\n- Pin Custom Timelines – Custom Timelines are Grok-powered topic feeds you can pin for the topics you follow most.\n- Turn on Priority Notifications – Priority Notifications surface your key interactions first.\n- Open your History tab – The History tab is one unified place for your bookmarks, likes, videos, and articles.\n- Subscribe to X Premium – X Premium unlocks a blue checkmark, boosted visibility, prioritized replies, fewer ads, longer videos, and post editing. It also gives you creator revenue sharing and the ability to offer exclusive content to subscribers.\n\nWHO X IS FOR\n\nX is for people who follow breaking news and live events in real time, for sports, tech, music, and politics fans, for creators and podcasters who stream and create original video content for an audience, and for anyone building a community around gaming, entertainment, crypto, entrepreneurship, or tech.\n\nWHY X?\n\nIn a world of constant change, X is your real-time source to stay ahead of the curve, connect with people, explore diverse perspectives, and create standout content. From breaking live news and trending memes to top podcasts, live streams, and original videos from your favorite creators, X brings it all together in one powerful social experience.\n\nPrivacy Policy: https://x.com/privacy\nTerms and Conditions: https://x.com/tos\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music, politics: whatever you're into, the conversation starts here, raw and unfiltered.\n\nIt's also a place to be heard. Post your take on the day's news, go live, and grow an audience for whatever you create. Millions of people come to X every day to find out what's happening and talk about it.\n\n\nWHAT YOU CAN DO ON X\n\n- Follow breaking news – Get news from around the world before it hits the headlines, with real-time updates on trending topics and viral conversations.\n- Post to a global community – Share your thoughts, photos, and videos. Join millions of users shaping public dialogue across social, cultural, and political conversations.\n- Ask Grok – Grok is the AI assistant powered by X's real-time data. Ask Grok to summarize trending news, explain videos, or give you more context about posts. Grok also powers the photo and video editing tools in the app.\n- Create original videos – The built-in Video Editor and Recorder lets you shoot, add multi-language captions, apply green screen effects, and post pro-level content directly in the app.\n- Go live on video – Stream a concert, a live game, or your thoughts on a hot topic, and keep your audience engaged with enhanced livestream tools.\n- Watch video and podcasts – From live breaking news and sports clips to podcasts and gaming sessions up to 3 hours long. Many of the world's leading voices in comedy, gaming, podcasting, and politics share their content on X.\n- Host live audio with Spaces – Spaces is X's audio feature for hosting discussions, holding interviews, or starting your next live podcast.\n- Message privately – Connect and chat with friends, followers, customers, or collaborators through Direct Messages.\n- Pin Custom Timelines – Custom Timelines are Grok-powered topic feeds you can pin for the topics you follow most.\n- Turn on Priority Notifications – Priority Notifications surface your key interactions first.\n- Open your History tab – The History tab is one unified place for your bookmarks, likes, videos, and articles.\n- Subscribe to X Premium – X Premium unlocks a blue checkmark, boosted visibility, prioritized replies, fewer ads, longer videos, and post editing. It also gives you creator revenue sharing and the ability to offer exclusive content to subscribers.\n\nWHO X IS FOR\n\nX is for people who follow breaking news and live events in real time, for sports, tech, music, and politics fans, for creators and podcasters who stream and create original video content for an audience, and for anyone building a community around gaming, entertainment, crypto, entrepreneurship, or tech.\n\nWHY X?\n\nIn a world of constant change, X is your real-time source to stay ahead of the curve, connect with people, explore diverse perspectives, and create standout content. From breaking live news and trending memes to top podcasts, live streams, and original videos from your favorite creators, X brings it all together in one powerful social experience.\n\nPrivacy Policy: https://x.com/privacy\nTerms and Conditions: https://x.com/tos\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1809.png",
-      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.51",
           "date": "2026-12-11",
           "localizedDescription": "Tweaks: bhFLEX, BHTwitter, CallessKit, TWIGalaxy\n\nX (formerly Twitter) is a social media app where you can follow breaking news, live events, and trending topics as they happen. Sports, tech, music…",
-          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1809-X%2012.51%20NFB+TWI%207.4.2%20%5B@ipavault%5D.ipa",
           "size": 267165820,
           "minOSVersion": "15.4"
         }
@@ -320,15 +332,15 @@
       "versionDate": "2026-12-09",
       "size": 553012141,
       "minOSVersion": "14.0",
-      "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over a billion people come to TikTok to share what they love, learn new things, and find ideas that make everyday life more interesting.\n\nYour experience on TikTok is built around what you're into, not who you know. Just watch, like, and scroll to discover videos, creators, and communities you are delighted to discover. From quick recipes to game highlights, fashion tips to music and trending sounds, your For You feed reflects your current interests and changes based on what surprises and inspires you.\n\nCreating is simple. Capture and post everyday moments and turn them into something special with easy editing tools, effects, sounds, and music. Use our free library of sounds and music in your videos, plus filters and creative tools that help your content stand out. On TikTok, anyone can create, and ideas that inspire pick up momentum.\n\nTikTok is also where discovery becomes part of your everyday life. Find creators to follow, new ideas to try, and products you will love from small businesses and brands around the world. TikTok offers more than 50 preset safety and privacy features, from private accounts and content filters to screen time tools and Family Pairing, so you can choose an experience that works for you. TikTok provides extra support for teens and families on the app, letting you set time and content preferences that feel right for your family. \n\n■ Personalized discovery\nA For You feed that learns what you enjoy. Discover videos, creators, LIVE streams, shopping, and communities based on what you watch, like, and share.\n■ Entertainment, learning, and everything in between\nComedy, gaming, DIY, beauty, sports, music, lifestyle, education, and more. Find content that makes you laugh, think, and try something new.\n■ Simple, powerful creation tools\nRecord in clips, pause and resume, trim and merge, add text and stickers, and fine tune your video without leaving the app.\n■ Sounds, music, and effects\nUse our free library of sounds and music in your videos, plus filters, effects, and creative tools that help you express yourself and make your videos stand out.\n■ A global community of creators\nFollow your favorite creators and discover new voices every day. Share your own story or support the people who inspire you.\n■ Discover and shop with TikTok Shop\nExplore trending products, exclusive deals, and seamless shopping experiences inspired by creators and brands you love, all in one place. Shop directly from videos, LIVE, and the Shop tab, track your orders, and enjoy a safe, secure shopping experience.\n■ Go LIVE and connect in real time\nStart a LIVE to chat with your community, share moments as they happen, and unlock special features and benefits where available.\n■ Tools to shape your experience\nUse more than 50 safety and privacy features, from private accounts and content filters to screen time tools, Family Pairing, and other controls, to choose how TikTok works for you and your family.\n\nReady to see what you discover next? Download TikTok to start watching, creating, and exploring your world in a new way.\n\nNote: If you subscribe via Apple, payment will be charged to App Store Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period at the rate of the selected plan. Subscriptions and auto-renewal may be managed by going to Account Settings after purchase.\n\nLearn more about our safety tools, resources, and policies at the TikTok Safety Center: https://www.tiktok.com/safety/en\n\nTerms of Service:\nhttps://www.tiktok.com/legal/terms-of-service\nPrivacy Policy:\nhttps://www.tiktok.com/legal/privacy-policy\nFeedback?\nContact us at https://www.tiktok.com/legal/report/feedback or tweet us @tiktok_us\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over a billion people come to TikTok to share what they love, learn new things, and find ideas that make everyday life more interesting.\n\nYour experience on TikTok is built around what you're into, not who you know. Just watch, like, and scroll to discover videos, creators, and communities you are delighted to discover. From quick recipes to game highlights, fashion tips to music and trending sounds, your For You feed reflects your current interests and changes based on what surprises and inspires you.\n\nCreating is simple. Capture and post everyday moments and turn them into something special with easy editing tools, effects, sounds, and music. Use our free library of sounds and music in your videos, plus filters and creative tools that help your content stand out. On TikTok, anyone can create, and ideas that inspire pick up momentum.\n\nTikTok is also where discovery becomes part of your everyday life. Find creators to follow, new ideas to try, and products you will love from small businesses and brands around the world. TikTok offers more than 50 preset safety and privacy features, from private accounts and content filters to screen time tools and Family Pairing, so you can choose an experience that works for you. TikTok provides extra support for teens and families on the app, letting you set time and content preferences that feel right for your family. \n\n■ Personalized discovery\nA For You feed that learns what you enjoy. Discover videos, creators, LIVE streams, shopping, and communities based on what you watch, like, and share.\n■ Entertainment, learning, and everything in between\nComedy, gaming, DIY, beauty, sports, music, lifestyle, education, and more. Find content that makes you laugh, think, and try something new.\n■ Simple, powerful creation tools\nRecord in clips, pause and resume, trim and merge, add text and stickers, and fine tune your video without leaving the app.\n■ Sounds, music, and effects\nUse our free library of sounds and music in your videos, plus filters, effects, and creative tools that help you express yourself and make your videos stand out.\n■ A global community of creators\nFollow your favorite creators and discover new voices every day. Share your own story or support the people who inspire you.\n■ Discover and shop with TikTok Shop\nExplore trending products, exclusive deals, and seamless shopping experiences inspired by creators and brands you love, all in one place. Shop directly from videos, LIVE, and the Shop tab, track your orders, and enjoy a safe, secure shopping experience.\n■ Go LIVE and connect in real time\nStart a LIVE to chat with your community, share moments as they happen, and unlock special features and benefits where available.\n■ Tools to shape your experience\nUse more than 50 safety and privacy features, from private accounts and content filters to screen time tools, Family Pairing, and other controls, to choose how TikTok works for you and your family.\n\nReady to see what you discover next? Download TikTok to start watching, creating, and exploring your world in a new way.\n\nNote: If you subscribe via Apple, payment will be charged to App Store Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period at the rate of the selected plan. Subscriptions and auto-renewal may be managed by going to Account Settings after purchase.\n\nLearn more about our safety tools, resources, and policies at the TikTok Safety Center: https://www.tiktok.com/safety/en\n\nTerms of Service:\nhttps://www.tiktok.com/legal/terms-of-service\nPrivacy Policy:\nhttps://www.tiktok.com/legal/privacy-policy\nFeedback?\nContact us at https://www.tiktok.com/legal/report/feedback or tweet us @tiktok_us\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1761.png",
-      "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.1.0",
           "date": "2026-12-09",
           "localizedDescription": "Tweaks: Infinitok\n\nTikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over…",
-          "downloadURL": "https://fastsign.dev/d/2hj2kc5m/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/1y8952k7/ipavault/1761-TikTok%2048.1.0%20%28Infinitok%201.0.1%29%20%5B@ipavault%5D.ipa",
           "size": 553012141,
           "minOSVersion": "14.0"
         }
@@ -341,7 +353,7 @@
       "type": 1
     },
     {
-      "name": "TwitchAdBlock (v0.1.33 - IPAVault) - Patched - Liquid Glass",
+      "name": "TwitchAdBlock (v0.1.34 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
@@ -351,16 +363,16 @@
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-14T00:00:00Z",
+          "date": "2026-12-15T00:00:00Z",
           "localizedDescription": "This uses 32.4 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.33)%20Glass.ipa",
-          "size": 206025659
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.34)%20Glass.ipa",
+          "size": 206040399
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.33)%20Glass.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.4%20(TwitchAdBlock%200.1.34)%20Glass.ipa",
       "version": "32.4",
-      "size": 206025659
+      "size": 206040399
     },
     {
       "name": "TwitchUnblock",
@@ -395,28 +407,28 @@
       "name": "Lyfta",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "AppTesters IPA Repo",
-      "version": "1.174",
-      "versionDate": "2026-12-13",
-      "size": 68292912,
+      "version": "1.175",
+      "versionDate": "2026-12-14",
+      "size": 68290516,
       "minOSVersion": "16.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker\n\n• Bundle ID: com.lyftaios\n• Updated to: 1.175\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
         {
-          "version": "1.174",
-          "date": "2026-12-13",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 68292912,
+          "version": "1.175",
+          "date": "2026-12-14",
+          "localizedDescription": "@blatants | Lyfta: Gym & Workout Tracker • Bundle ID: com.lyftaios • Updated to: 1.175 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 68290516,
           "minOSVersion": "16.0"
         }
       ],
-      "subtitle": "Injected with Subscription Unlocked",
+      "subtitle": "Subscription unlocked",
       "tintColor": "#9CBEDC",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
       "bundleID": "com.lyftaios",
-      "fullDate": "20261213040212",
+      "fullDate": "20261214040212",
       "type": 1
     },
     {
@@ -427,7 +439,7 @@
       "versionDate": "2026-12-09",
       "size": 224110081,
       "minOSVersion": "18.0",
-      "localizedDescription": "Achieve your nutrition, calorie, macro & fitness goals with MyFitnessPal – the AI-powered food & fitness tracker with everything you need. Join the millions of users who've created over 100 billion food logs and counting! Calories, macros, food, workouts – track it all in one place with one of the most comprehensive health, nutrition & fitness tracking apps available. Now with a built-in AI nutrition Coach for personalized guidance based on your goals and history. Plus GLP-1 journey support - log doses and set reminders.\n\nCreate personalized fitness & nutrition goals, build better habits around food, nutrition & calorie tracking and monitor your water intake. Download the app & start your free Premium trial today. With MyFitnessPal, you get food inspiration, an intermittent fasting tracker, science backed nutrition, and powerful fitness logging tools. MyFitnessPal is the #1 nutrition, macro & calorie tracking app in the U.S. – as featured in the New York Times, Forbes, the Today Show & U.S. News & World Report.\n\nMore than a calorie tracker & food journal – MyFitnessPal is an AI-powered health, nutrition & fitness platform built to help you track macros, monitor nutrition progress & crush your fitness goals.\n\nNEW FEATURE: AI COACH\n■ Nutrition insights tailored to your goals, habits, and logging history\n■ Guidance to find what you need in the app, faster\n\nNEW FEATURE: GLP-1 TRACKING\n■ Log & track how you feel on your GLP-1 medications to spot patterns in your symptoms & side effects.\n■ Stick to your schedule with custom reminders for your GLP-1 medication\n■ Build healthy habits that actually stick with simple nutrition & medication for tracking your GLP-1 journey\n\nTRACK FOOD, CALORIES & MACROS WITH AI\n■ Log meals effortlessly from 20.5M+ foods, including restaurant dishes – nutrition & calorie tracking made simple\n■ Full nutrition & macro tracker breakdown – carbs, fat & protein – with custom targets for macros, protein, sodium, fiber & more\n■ Stay hydrated with the built-in water tracker\n\nFITNESS TRACKING, WORKOUTS & PROGRESS\n■ Log workouts & steps to monitor health, nutrition & calorie burn\n■ Track calories, macros, nutrition stats & health insights at a glance or dive deep into the details\n■ See how fitness activity, nutrition & diet affect your daily calorie goals\n■ Wear OS support – calorie tracker, water tracker & macro tracker on your wrist. Add complications to the home screen for faster logging and the tile for tracking nutrients at a glance\n\nPERSONALIZED FITNESS PLANS & NUTRITION TOOLS\n■ Customize calorie, nutrition & fitness goals – weight loss, gain, maintenance, or performance\n■ Personalized nutrition & health dashboard – stats all in one place\n■ Save meals & recipes for quick calorie, nutrition & macro logging\n■ Streamlined meal planner to simplify nutrition tracking & hit your calorie & macro targets\n■ Connect 40+ fitness trackers, smartwatches & health apps via one unified nutrition & fitness ecosystem\n■ Find friends & motivation in the MyFitnessPal community\n\nPREMIUM\n■ Faster nutrition, calorie & macro tracking with barcode scan, meal scan & voice logging\n■ Customized macro, calorie & nutrition goals tailored to your fitness targets\n■ Ad-free logging with built-in nutrition insights & calorie & macro progress comparisons\n■ Net Carbs Mode – track net carbs across all food, nutrition & macro logs for keto and low-carb diets\n\nPREMIUM PLUS\n■ All Premium features, including barcode scanning, now paired with full nutrition-focused meal planning\n■ Personalized meal plans, integrated grocery delivery & smart calorie, nutrition & macro tracking tools\n■ 1500+ healthy recipes tailored to your calorie, macro, nutrition & fitness goals\n\nMyFitnessPal is the leading health and fitness tracking app to help you conquer your calorie, nutrition & fitness goals.\n\nView our terms & conditions and privacy policy:\nhttps://www.myfitnesspal.com/terms-of-service\nhttps://www.myfitnesspal.com/privacy-policy\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Achieve your nutrition, calorie, macro & fitness goals with MyFitnessPal – the AI-powered food & fitness tracker with everything you need. Join the millions of users who've created over 100 billion food logs and counting! Calories, macros, food, workouts – track it all in one place with one of the most comprehensive health, nutrition & fitness tracking apps available. Now with a built-in AI nutrition Coach for personalized guidance based on your goals and history. Plus GLP-1 journey support - log doses and set reminders.\n\nCreate personalized fitness & nutrition goals, build better habits around food, nutrition & calorie tracking and monitor your water intake. Download the app & start your free Premium trial today. With MyFitnessPal, you get food inspiration, an intermittent fasting tracker, science backed nutrition, and powerful fitness logging tools. MyFitnessPal is the #1 nutrition, macro & calorie tracking app in the U.S. – as featured in the New York Times, Forbes, the Today Show & U.S. News & World Report.\n\nMore than a calorie tracker & food journal – MyFitnessPal is an AI-powered health, nutrition & fitness platform built to help you track macros, monitor nutrition progress & crush your fitness goals.\n\nNEW FEATURE: AI COACH\n■ Nutrition insights tailored to your goals, habits, and logging history\n■ Guidance to find what you need in the app, faster\n\nNEW FEATURE: GLP-1 TRACKING\n■ Log & track how you feel on your GLP-1 medications to spot patterns in your symptoms & side effects.\n■ Stick to your schedule with custom reminders for your GLP-1 medication\n■ Build healthy habits that actually stick with simple nutrition & medication for tracking your GLP-1 journey\n\nTRACK FOOD, CALORIES & MACROS WITH AI\n■ Log meals effortlessly from 20.5M+ foods, including restaurant dishes – nutrition & calorie tracking made simple\n■ Full nutrition & macro tracker breakdown – carbs, fat & protein – with custom targets for macros, protein, sodium, fiber & more\n■ Stay hydrated with the built-in water tracker\n\nFITNESS TRACKING, WORKOUTS & PROGRESS\n■ Log workouts & steps to monitor health, nutrition & calorie burn\n■ Track calories, macros, nutrition stats & health insights at a glance or dive deep into the details\n■ See how fitness activity, nutrition & diet affect your daily calorie goals\n■ Wear OS support – calorie tracker, water tracker & macro tracker on your wrist. Add complications to the home screen for faster logging and the tile for tracking nutrients at a glance\n\nPERSONALIZED FITNESS PLANS & NUTRITION TOOLS\n■ Customize calorie, nutrition & fitness goals – weight loss, gain, maintenance, or performance\n■ Personalized nutrition & health dashboard – stats all in one place\n■ Save meals & recipes for quick calorie, nutrition & macro logging\n■ Streamlined meal planner to simplify nutrition tracking & hit your calorie & macro targets\n■ Connect 40+ fitness trackers, smartwatches & health apps via one unified nutrition & fitness ecosystem\n■ Find friends & motivation in the MyFitnessPal community\n\nPREMIUM\n■ Faster nutrition, calorie & macro tracking with barcode scan, meal scan & voice logging\n■ Customized macro, calorie & nutrition goals tailored to your fitness targets\n■ Ad-free logging with built-in nutrition insights & calorie & macro progress comparisons\n■ Net Carbs Mode – track net carbs across all food, nutrition & macro logs for keto and low-carb diets\n\nPREMIUM PLUS\n■ All Premium features, including barcode scanning, now paired with full nutrition-focused meal planning\n■ Personalized meal plans, integrated grocery delivery & smart calorie, nutrition & macro tracking tools\n■ 1500+ healthy recipes tailored to your calorie, macro, nutrition & fitness goals\n\nMyFitnessPal is the leading health and fitness tracking app to help you conquer your calorie, nutrition & fitness goals.\n\nView our terms & conditions and privacy policy:\nhttps://www.myfitnesspal.com/terms-of-service\nhttps://www.myfitnesspal.com/privacy-policy\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -455,7 +467,7 @@
       "versionDate": "2026-06-10",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro_1.0.1o\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Balatro_1.0.1o\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
@@ -510,11 +522,11 @@
       "versions": [
         {
           "version": "3.3.3",
-          "buildVersion": "11640",
+          "buildVersion": "11643",
           "date": "2026-11-19T17:45:00Z",
-          "localizedDescription": "## 📦 v3.3.3-beta: 2026-12-12\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
+          "localizedDescription": "## 📦 v3.3.3-beta: 2026-12-14\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n- i18n: new translations from Crowdin (#1239)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n- CI: bump getplumber/plumber from 0.7.27 to 0.7.37 in the actions group (#1240)\n- ci: write release tags with the admin PAT ahead of a tag ruleset (#1242)\n- deps: Bump the nuget group with 3 updates (#1241)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
           "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3-beta/Apps2Samsung-v3.3.3-beta-ios-unsigned.ipa",
-          "size": 45541325,
+          "size": 45541322,
           "minOSVersion": "15.0"
         }
       ],
@@ -525,9 +537,9 @@
         }
       },
       "version": "3.3.3",
-      "versionDescription": "## 📦 v3.3.3-beta: 2026-12-12\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
+      "versionDescription": "## 📦 v3.3.3-beta: 2026-12-14\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n### 🐛 Bug fixes\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n- i18n: new translations from Crowdin (#1239)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n- CI: bump getplumber/plumber from 0.7.27 to 0.7.37 in the actions group (#1240)\n- ci: write release tags with the admin PAT ahead of a tag ruleset (#1242)\n- deps: Bump the nuget group with 3 updates (#1241)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.2-beta...v3.3.3-beta",
       "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3-beta/Apps2Samsung-v3.3.3-beta-ios-unsigned.ipa",
-      "size": 45541325,
+      "size": 45541322,
       "minOSVersion": "15.0"
     }
   ]
