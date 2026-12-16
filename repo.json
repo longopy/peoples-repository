@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-16 16:05 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-16 17:56 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -37,32 +37,26 @@
       "type": 1
     },
     {
-      "name": "YTPlus/YTLite Cracked (6.0.1) - IPAVault - Patched",
+      "name": "YTPlus/YTLite Cracked (6.0.2) - v21.50.4 (itzzace0)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
-      "version": "21.50.4",
-      "versionDate": "2026-12-14",
-      "size": 174721335,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality, YTABConfig, YTVideoOverlay, YouGroupSettings, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with plugin/widget support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20%28YTPlus%206.0.1%20base%29%20%5B@ipavault%5D.ipa",
+      "subtitle": "Cracked by itzzace0",
+      "localizedDescription": "This is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by itzzace0.",
+      "tintColor": "#D68A8A",
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-14",
-          "localizedDescription": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality, YTABConfig, YTVideoOverlay, YouGroupSettings, YTLite\n\nThis is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by Spy_G. Build by IPAVault, this comes with…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.50.4%20%28YTPlus%206.0.1%20base%29%20%5B@ipavault%5D.ipa",
-          "size": 174721335,
-          "minOSVersion": "17.0"
+          "date": "2026-12-17T00:00:00Z",
+          "localizedDescription": "This uses 21.50.4 version of YouTube.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTPlus_6.0.2_21.50.4_itzzacecracked.ipa",
+          "size": 156406845
         }
       ],
-      "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4",
-      "tintColor": "#D68A8A",
-      "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "bundleID": "com.google.ios.youtube",
-      "fullDate": "20261214040212",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTPlus_6.0.2_21.50.4_itzzacecracked.ipa",
+      "version": "21.50.4",
+      "size": 156406845
     },
     {
       "name": "YTKACE (1.2.2 - iOS 17+ Support)",
