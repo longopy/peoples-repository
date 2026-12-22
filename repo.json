@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-22 08:48 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-22 22:02 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -65,7 +65,7 @@
       "type": 1
     },
     {
-      "name": "YTKACE (1.3.0 - iOS 17+ Support)",
+      "name": "YTKACE (1.3.1 - iOS 17+ Support)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
@@ -75,16 +75,16 @@
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-22T00:00:00Z",
+          "date": "2026-12-23T00:00:00Z",
           "localizedDescription": "This uses 21.51.1 version of YouTube.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.3.0_YouTube_21.51.1.ipa",
-          "size": 146933347
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "size": 146940564
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.3.0_YouTube_21.51.1.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.3.1_YouTube_21.51.1.ipa",
       "version": "21.51.1",
-      "size": 146933347
+      "size": 146940564
     },
     {
       "name": "YTMACE (0.2.0)",
@@ -191,18 +191,18 @@
       "tintColor": "#8B78B0",
       "versions": [
         {
-          "version": "360.0_0.36.0",
-          "buildVersion": "128220.20261221091859",
-          "date": "2026-12-21T10:25:14Z",
-          "size": 113966256,
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0.ipa",
-          "localizedDescription": "astral 0.36.0",
+          "version": "360.0_0.37.2",
+          "buildVersion": "128220.20261222195659",
+          "date": "2026-12-22T20:48:48Z",
+          "size": 113998805,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.2/astral-0.37.2.ipa",
+          "localizedDescription": "astral 0.37.2",
           "minOSVersion": "18.0"
         }
       ],
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0.ipa",
-      "version": "360.0_0.36.0",
-      "size": 113966256,
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.2/astral-0.37.2.ipa",
+      "version": "360.0_0.37.2",
+      "size": 113998805,
       "minOSVersion": "18.0"
     },
     {
@@ -265,28 +265,28 @@
       "name": "TikTok (Infinitok 1.1.0)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "@ipavault",
-      "version": "48.2.0",
-      "versionDate": "2026-12-15",
-      "size": 559892984,
+      "version": "48.3.0",
+      "versionDate": "2026-12-22",
+      "size": 571309176,
       "minOSVersion": "14.0",
       "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1907.png",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "48.2.0",
-          "date": "2026-12-15",
+          "version": "48.3.0",
+          "date": "2026-12-22",
           "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
-          "size": 559892984,
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "size": 571309176,
           "minOSVersion": "14.0"
         }
       ],
       "subtitle": "Tweaks: Infinitok",
       "tintColor": "#BA949C",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1907.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2073.png",
       "bundleID": "com.zhiliaoapp.musically",
-      "fullDate": "20261215023639",
+      "fullDate": "20261222131546",
       "type": 1
     },
     {
