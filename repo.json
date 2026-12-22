@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-21 22:19 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-22 08:48 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -16,7 +16,7 @@
       "versionDate": "2026-12-21",
       "size": 160441161,
       "minOSVersion": "16.1",
-      "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Note that it does not work with free 7-day certificates.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Note that it does not work with free 7-day certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Retrine%201.0.4-b2%29%20No%20Plugins.ipa",
       "versions": [
@@ -37,26 +37,32 @@
       "type": 1
     },
     {
-      "name": "YTPlus/YTLite Cracked (6.0.3) + Bonus Tweaks - IPAVault",
+      "name": "YTPlus/YTLite Cracked (6.0.3)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
+      "version": "21.51.1",
+      "versionDate": "2026-12-21",
+      "size": 157430465,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED mode, default quality and player gestures. This cracked build removes the DRM check so premium features work without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "subtitle": "Cracked by itzzace0. Bonus Tweaks added by IPAVault.",
-      "localizedDescription": "This is the cracked version of YTPlus, without the Dan Account System DRM. This was cracked by itzzace0. Bonus Tweaks include: YTABConfig, YTweaks, YouPIP, DontEatMyContent, ReturnYouTubeDislike, LowContrastMode, VideoOverlay, YouGetCaption, YouSpeed, YouQuality, YouChooseQuality, YTUHD and Open in YouTube Safari Extension.",
-      "tintColor": "#D68A8A",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube_v21.51.1_YTPlus_v6.0.3_cracked%5Btg@tubevault%5D.ipa",
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-22T00:00:00Z",
-          "localizedDescription": "This uses 21.51.1 version of YouTube.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.51.1%20(YTPlus%206.0.3)%20%5B%40ipavault%5D.ipa",
-          "size": 175925984
+          "date": "2026-12-21",
+          "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YouTube_v21.51.1_YTPlus_v6.0.3_cracked%5Btg@tubevault%5D.ipa",
+          "size": 157430465,
+          "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/YouTube%2021.51.1%20(YTPlus%206.0.3)%20%5B%40ipavault%5D.ipa",
-      "version": "21.51.1",
-      "size": 175925984
+      "subtitle": "Tweaks: YTLite",
+      "tintColor": "#D68A8A",
+      "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261221223044",
+      "type": 1
     },
     {
       "name": "YTKACE (1.3.0 - iOS 17+ Support)",
@@ -81,34 +87,6 @@
       "size": 146933347
     },
     {
-      "name": "YTMusicUltimate+ (Patched - IPAVault)",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "TubeVault",
-      "version": "9.50.2",
-      "versionDate": "2026-12-14",
-      "size": 126231232,
-      "minOSVersion": "17.0",
-      "localizedDescription": "A patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, native Picture in Picture, and a swipe gesture volume boost up to 2000%. It also lets you toggle YouTube Music's hidden A/B test flags.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "9.50.2",
-          "date": "2026-12-14",
-          "localizedDescription": "A patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
-          "size": 126231232,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YouMusicPiP +2",
-      "tintColor": "#D68A8A",
-      "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "bundleID": "com.google.ios.youtubemusic",
-      "fullDate": "20261214040212",
-      "type": 1
-    },
-    {
       "name": "YTMACE (0.2.0)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
@@ -116,7 +94,7 @@
       "versionDate": "2026-12-19",
       "size": 106334662,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modded YouTube Music build that adds downloads for songs, albums and playlists, ad and Premium prompt blocking, background play with Picture in Picture, plus SponsorBlock and Return YouTube Dislike.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A modded YouTube Music build that adds downloads for songs, albums and playlists, ad and Premium prompt blocking, background play with Picture in Picture, plus SponsorBlock and Return YouTube Dislike.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
       "versions": [
@@ -169,32 +147,63 @@
       "minOSVersion": "16.1"
     },
     {
-      "name": "Unbound 1.13.2 (Discord 357.1 - App Store)",
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "beta-reports-active",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.avfoundation.multitasking-camera-access",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.devicecheck.appattest-environment",
+          "com.apple.developer.networking.carrier-constrained.appcategory",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "To connect to your devices",
+          "NSBluetoothPeripheralUsageDescription": "To connect to your devices",
+          "NSCameraUsageDescription": "By allowing access to your camera, you can take pictures and others will be able to see you in voice and video calls.",
+          "NSContactsUsageDescription": "We can help you find people you know on Discord. Your contacts will be regularly sent to us so you can connect with friends. You can turn this off any time.",
+          "NSLocalNetworkUsageDescription": "Allow Discord access to your local network to find devices using the same internet connection.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable services that require location",
+          "NSLocationAlwaysUsageDescription": "To enable services that require location",
+          "NSLocationWhenInUseUsageDescription": "To enable services that require location",
+          "NSMicrophoneUsageDescription": "By allowing access to your microphone, you'll be able to talk in calls.",
+          "NSPhotoLibraryAddUsageDescription": "By allowing access to your library, you'll be able to download photos and videos.",
+          "NSPhotoLibraryUsageDescription": "By allowing us access to your photos, you will be able to upload images as an avatar, server icon, and more, and you can send photos and videos to your friends and communities.",
+          "NSScreenCaptureUsageDescription": "By allowing access to your screen, you can go live and share it with others in voice and video calls.",
+          "NSSpeechRecognitionUsageDescription": "astral plugins transcribe audio on this device when you allow it.",
+          "NSUserTrackingUsageDescription": "Allowing tracking helps us show you Quests for games you play or are interested in. You can opt out anytime in your iOS settings."
+        }
+      },
+      "beta": true,
       "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "TubeVault",
-      "version": "357.1",
-      "versionDate": "2026-12-12",
-      "size": 120298415,
-      "minOSVersion": "16.0",
-      "localizedDescription": "A modded Discord build with Unbound injected, adding plugins, themes and fonts, a custom Home Screen icon, and blocking of tracking, ad attribution, Sentry and AppsFlyer. Widget support is included, but free 7-day certificate installs are not supported.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.2%20-%20Discord%20357.1-App%20Store%5Btg@tubevault%5D.ipa",
+      "category": "social",
+      "developerName": "astral",
+      "iconURL": "https://astral.llc/icon.png?v=2",
+      "localizedDescription": "Beta releases of astral, a native client mod for Discord on iOS and Android with Lua plugins. astral is below 1.0, so every release is a beta.",
+      "name": "astral",
+      "subtitle": "A native client mod for Discord, with Lua plugins.",
+      "tintColor": "#8B78B0",
       "versions": [
         {
-          "version": "357.1",
-          "date": "2026-12-12",
-          "localizedDescription": "A modded Discord build with Unbound injected, adding plugins, themes and fonts, a custom Home Screen icon, and blocking of tracking, ad attribution…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.2%20-%20Discord%20357.1-App%20Store%5Btg@tubevault%5D.ipa",
-          "size": 120298415,
-          "minOSVersion": "16.0"
+          "version": "360.0_0.36.0",
+          "buildVersion": "128220.20261221091859",
+          "date": "2026-12-21T10:25:14Z",
+          "size": 113966256,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0.ipa",
+          "localizedDescription": "astral 0.36.0",
+          "minOSVersion": "18.0"
         }
       ],
-      "subtitle": "Tweaks: Unbound",
-      "tintColor": "#AEB2E2",
-      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261212040204",
-      "type": 1
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0.ipa",
+      "version": "360.0_0.36.0",
+      "size": 113966256,
+      "minOSVersion": "18.0"
     },
     {
       "name": "Reddit",
@@ -204,15 +213,15 @@
       "versionDate": "2026-12-16",
       "size": 150757691,
       "minOSVersion": "16.0",
-      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
-      "downloadURL": "https://fastsign.dev/d/9esg0fvt/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.50.0",
           "date": "2026-12-16",
           "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
-          "downloadURL": "https://fastsign.dev/d/9esg0fvt/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
           "size": 150757691,
           "minOSVersion": "16.0"
         }
@@ -232,15 +241,15 @@
       "versionDate": "2026-12-17",
       "size": 279038876,
       "minOSVersion": "15.4",
-      "localizedDescription": "This X build bundles BHTwitter and TWIGalaxy for video and image downloads, ad removal, Twitter Blue features, themes, and confirmation prompts before likes, follows, and retweets. Hold the app icon at the top to open the mod settings, including Labs for native replies and Liquid Glass.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "This X build bundles BHTwitter and TWIGalaxy for video and image downloads, ad removal, Twitter Blue features, themes, and confirmation prompts before likes, follows, and retweets. Hold the app icon at the top to open the mod settings, including Labs for native replies and Liquid Glass.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1956.png",
-      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1956-X%2012.53%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1956-X%2012.53%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.53",
           "date": "2026-12-17",
           "localizedDescription": "This X build bundles BHTwitter and TWIGalaxy for video and image downloads, ad removal, Twitter Blue features, themes, and confirmation prompts…",
-          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1956-X%2012.53%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1956-X%2012.53%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
           "size": 279038876,
           "minOSVersion": "15.4"
         }
@@ -260,15 +269,15 @@
       "versionDate": "2026-12-15",
       "size": 559892984,
       "minOSVersion": "14.0",
-      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1907.png",
-      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.2.0",
           "date": "2026-12-15",
           "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
           "size": 559892984,
           "minOSVersion": "14.0"
         }
@@ -335,20 +344,20 @@
       "name": "Lyfta",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "AppTesters IPA Repo",
-      "version": "1.177",
-      "versionDate": "2026-12-19",
-      "size": 90131788,
+      "version": "1.178",
+      "versionDate": "2026-12-22",
+      "size": 90496603,
       "minOSVersion": "16.0",
-      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
         {
-          "version": "1.177",
-          "date": "2026-12-19",
+          "version": "1.178",
+          "date": "2026-12-22",
           "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 90131788,
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 90496603,
           "minOSVersion": "16.0"
         }
       ],
@@ -356,7 +365,7 @@
       "tintColor": "#9CBEDC",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
       "bundleID": "com.lyftaios",
-      "fullDate": "20261219013819",
+      "fullDate": "20261222024545",
       "type": 1
     },
     {
@@ -384,7 +393,7 @@
       "versionDate": "2025-04-24",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from joker cards across escalating blinds. This build is a straight port of the game with no tweaks or changes documented.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from joker cards across escalating blinds. This build is a straight port of the game with no tweaks or changes documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
