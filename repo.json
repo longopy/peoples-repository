@@ -3,38 +3,32 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-23 12:20 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-23 21:57 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
   "apps": [
     {
-      "name": "Retrine (v1.0.4 Beta 2 - Not Patched) IPAVault",
+      "name": "Retrine (v1.0.4 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
-      "version": "9.2.10",
-      "versionDate": "2026-12-21",
-      "size": 160441161,
-      "minOSVersion": "16.1",
-      "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Note that it does not work with free 7-day certificates.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Retrine%201.0.4-b2%29%20No%20Plugins.ipa",
+      "subtitle": "Mod by oneulddu, Build by IPAVault",
+      "localizedDescription": "This is a modded version of Spotify with Retrine, Clover, and Pixie injected. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine",
+      "tintColor": "#7FD29D",
       "versions": [
         {
           "version": "9.2.10",
-          "date": "2026-12-21",
-          "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Retrine%201.0.4-b2%29%20No%20Plugins.ipa",
-          "size": 160441161,
-          "minOSVersion": "16.1"
+          "date": "2026-12-24T00:00:00Z",
+          "localizedDescription": "This uses 9.2.10 version of Spotify with Clover and Pixie injected.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.4)%20No%20Plugins.ipa",
+          "size": 160795713
         }
       ],
-      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
-      "tintColor": "#7FD29D",
-      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "bundleID": "com.spotify.client",
-      "fullDate": "20261221171117",
-      "type": 1
+      "appPermissions": {},
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.4)%20No%20Plugins.ipa",
+      "version": "9.2.10",
+      "size": 160795713
     },
     {
       "name": "YTPlus/YTLite Cracked (6.0.3)",
@@ -87,23 +81,23 @@
       "size": 146940564
     },
     {
-      "name": "YTMACE (0.2.0)",
+      "name": "YTMACE (0.2.1)",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "TubeVault",
       "version": "9.51.1",
-      "versionDate": "2026-12-20",
-      "size": 106334662,
+      "versionDate": "2026-12-23",
+      "size": 106355420,
       "minOSVersion": "17.0",
       "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
       "versions": [
         {
           "version": "9.51.1",
-          "date": "2026-12-20",
+          "date": "2026-12-23",
           "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
-          "size": 106334662,
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+          "size": 106355420,
           "minOSVersion": "17.0"
         }
       ],
@@ -111,7 +105,7 @@
       "tintColor": "#D68A8A",
       "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "bundleID": "com.google.ios.youtubemusic",
-      "fullDate": "20261220000000",
+      "fullDate": "20261223191307",
       "type": 1
     },
     {
@@ -147,63 +141,32 @@
       "minOSVersion": "16.1"
     },
     {
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "beta-reports-active",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.avfoundation.multitasking-camera-access",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.devicecheck.appattest-environment",
-          "com.apple.developer.networking.carrier-constrained.appcategory",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.security.application-groups",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "To connect to your devices",
-          "NSBluetoothPeripheralUsageDescription": "To connect to your devices",
-          "NSCameraUsageDescription": "By allowing access to your camera, you can take pictures and others will be able to see you in voice and video calls.",
-          "NSContactsUsageDescription": "We can help you find people you know on Discord. Your contacts will be regularly sent to us so you can connect with friends. You can turn this off any time.",
-          "NSLocalNetworkUsageDescription": "Allow Discord access to your local network to find devices using the same internet connection.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable services that require location",
-          "NSLocationAlwaysUsageDescription": "To enable services that require location",
-          "NSLocationWhenInUseUsageDescription": "To enable services that require location",
-          "NSMicrophoneUsageDescription": "By allowing access to your microphone, you'll be able to talk in calls.",
-          "NSPhotoLibraryAddUsageDescription": "By allowing access to your library, you'll be able to download photos and videos.",
-          "NSPhotoLibraryUsageDescription": "By allowing us access to your photos, you will be able to upload images as an avatar, server icon, and more, and you can send photos and videos to your friends and communities.",
-          "NSScreenCaptureUsageDescription": "By allowing access to your screen, you can go live and share it with others in voice and video calls.",
-          "NSSpeechRecognitionUsageDescription": "astral plugins transcribe audio on this device when you allow it.",
-          "NSUserTrackingUsageDescription": "Allowing tracking helps us show you Quests for games you play or are interested in. You can opt out anytime in your iOS settings."
-        }
-      },
-      "beta": true,
+      "name": "Discord (Astral 0.48.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
-      "category": "social",
-      "developerName": "astral",
-      "iconURL": "https://astral.llc/icon.png?v=2",
-      "localizedDescription": "Beta releases of astral, a native client mod for Discord on iOS and Android with Lua plugins. astral is below 1.0, so every release is a beta.",
-      "name": "astral",
-      "subtitle": "A native client mod for Discord, with Lua plugins.",
-      "tintColor": "#8B78B0",
+      "developerName": "astral-app",
+      "version": "360.0_0.48.0",
+      "versionDate": "2026-12-23",
+      "size": 114705105,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0.ipa",
       "versions": [
         {
-          "version": "360.0_0.45.0",
-          "buildVersion": "128454.20261223113402",
-          "date": "2026-12-23T11:58:03Z",
-          "size": 114677289,
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.45.0/astral-0.45.0.ipa",
-          "localizedDescription": "astral 0.45.0",
+          "version": "360.0_0.48.0",
+          "date": "2026-12-23",
+          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0.ipa",
+          "size": 114705105,
           "minOSVersion": "18.0"
         }
       ],
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.45.0/astral-0.45.0.ipa",
-      "version": "360.0_0.45.0",
-      "size": 114677289,
-      "minOSVersion": "18.0"
+      "subtitle": "Tweaks: astral",
+      "tintColor": "#9292BA",
+      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261223125926",
+      "type": 1
     },
     {
       "name": "Reddit",
@@ -404,20 +367,20 @@
       "versionDate": "2025-04-24",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from joker cards across escalating blinds. This build is a straight port of the game with no tweaks or changes documented.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
         {
           "version": "1.0.1o",
           "date": "2025-04-24",
-          "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from joker cards across escalating blinds. This build is a straight port of the game with…",
+          "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.",
           "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
           "size": 61704079,
           "minOSVersion": "7.0"
         }
       ],
-      "subtitle": "Balatro is a poker roguelike where you build scoring hands from joker cards across escalating blinds. This build is a straight port of the game with…",
+      "subtitle": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.",
       "tintColor": "#789CB0",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "bundleID": "org.htf65jud.balatro",
