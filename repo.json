@@ -3,13 +3,13 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-23 21:57 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-24 12:30 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
   "apps": [
     {
-      "name": "Retrine (v1.0.4 - Not Patched) IPAVault",
+      "name": "Retrine (1.0.5 Beta 1 - Not Patched) IPAVault",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
@@ -21,14 +21,14 @@
           "version": "9.2.10",
           "date": "2026-12-24T00:00:00Z",
           "localizedDescription": "This uses 9.2.10 version of Spotify with Clover and Pixie injected.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.4)%20No%20Plugins.ipa",
-          "size": 160795713
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.5-b1)%20No%20Plugins.ipa",
+          "size": 160967254
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.4)%20No%20Plugins.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.5-b1)%20No%20Plugins.ipa",
       "version": "9.2.10",
-      "size": 160795713
+      "size": 160967254
     },
     {
       "name": "YTPlus/YTLite Cracked (6.0.3)",
@@ -38,7 +38,7 @@
       "versionDate": "2026-12-21",
       "size": 157430465,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED mode, default quality and player gestures. This cracked build removes the DRM check so premium features work without a subscription.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED mode, default quality and player gestures. This cracked build removes the DRM check so premium features work without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YouTube_v21.51.1_YTPlus_v6.0.3_cracked%5Btg@tubevault%5D.ipa",
       "versions": [
@@ -88,7 +88,7 @@
       "versionDate": "2026-12-23",
       "size": 106355420,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
       "versions": [
@@ -141,23 +141,23 @@
       "minOSVersion": "16.1"
     },
     {
-      "name": "Discord (Astral 0.48.0)",
+      "name": "Discord (Astral 0.55.1)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "astral-app",
-      "version": "360.0_0.48.0",
-      "versionDate": "2026-12-23",
-      "size": 114705105,
+      "version": "361.0_0.55.1",
+      "versionDate": "2026-12-24",
+      "size": 106565288,
       "minOSVersion": "18.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0.ipa",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.1/astral-0.55.1.ipa",
       "versions": [
         {
-          "version": "360.0_0.48.0",
-          "date": "2026-12-23",
+          "version": "361.0_0.55.1",
+          "date": "2026-12-24",
           "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0.ipa",
-          "size": 114705105,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.1/astral-0.55.1.ipa",
+          "size": 106565288,
           "minOSVersion": "18.0"
         }
       ],
@@ -165,7 +165,7 @@
       "tintColor": "#9292BA",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261223125926",
+      "fullDate": "20261224014909",
       "type": 1
     },
     {
@@ -176,15 +176,15 @@
       "versionDate": "2026-12-16",
       "size": 150757691,
       "minOSVersion": "16.0",
-      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.50.0",
           "date": "2026-12-16",
           "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
           "size": 150757691,
           "minOSVersion": "16.0"
         }
@@ -200,28 +200,28 @@
       "name": "X (NFB+TWI 7.5.0)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "@ipavault",
-      "version": "12.54.1",
+      "version": "12.55",
       "versionDate": "2026-12-23",
-      "size": 299050651,
+      "size": 303359810,
       "minOSVersion": "15.4",
-      "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2096.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2096-X%2012.54.1%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+      "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2123.png",
+      "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "12.54.1",
+          "version": "12.55",
           "date": "2026-12-23",
           "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2096-X%2012.54.1%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
-          "size": 299050651,
+          "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+          "size": 303359810,
           "minOSVersion": "15.4"
         }
       ],
       "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit +1",
       "tintColor": "#61AAC7",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2096.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2123.png",
       "bundleID": "com.atebits.Tweetie2",
-      "fullDate": "20261223105357",
+      "fullDate": "20261223225912",
       "type": 1
     },
     {
@@ -232,15 +232,15 @@
       "versionDate": "2026-12-22",
       "size": 571309176,
       "minOSVersion": "14.0",
-      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.3.0",
           "date": "2026-12-22",
           "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
           "size": 571309176,
           "minOSVersion": "14.0"
         }
@@ -253,7 +253,7 @@
       "type": 1
     },
     {
-      "name": "TwitchAdBlock (v0.1.38 - IPAVault) - Patched - Liquid Glass",
+      "name": "TwitchAdBlock (v0.1.39 - IPAVault) - Patched - Liquid Glass",
       "bundleIdentifier": "tv.twitch",
       "developerName": "TubeVault",
       "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
@@ -263,16 +263,16 @@
       "versions": [
         {
           "version": "32.5",
-          "date": "2026-12-22T00:00:00Z",
+          "date": "2026-12-24T00:00:00Z",
           "localizedDescription": "This uses 32.5 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.5%20(TwitchAdBlock%200.1.38)%20Glass.ipa",
-          "size": 206664524
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.5%20(TwitchAdBlock%200.1.39)%20Glass.ipa",
+          "size": 206678350
         }
       ],
       "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.5%20(TwitchAdBlock%200.1.38)%20Glass.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.5%20(TwitchAdBlock%200.1.39)%20Glass.ipa",
       "version": "32.5",
-      "size": 206664524
+      "size": 206678350
     },
     {
       "name": "TwitchUnblock",
@@ -311,7 +311,7 @@
       "versionDate": "2026-12-22",
       "size": 90496603,
       "minOSVersion": "16.0",
-      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -339,7 +339,7 @@
       "versionDate": "2026-12-16",
       "size": 224563593,
       "minOSVersion": "18.0",
-      "localizedDescription": "MyFitnessPal is a calorie counter and nutrition tracker with a built-in AI Coach for logging food and hitting your goals. This build unlocks the subscription, though some features are server-sided and won't be accessible.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "MyFitnessPal is a calorie counter and nutrition tracker with a built-in AI Coach for logging food and hitting your goals. This build unlocks the subscription, though some features are server-sided and won't be accessible.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/MyFitnessPal_26.50.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -367,7 +367,7 @@
       "versionDate": "2025-04-24",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
