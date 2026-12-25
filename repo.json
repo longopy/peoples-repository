@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-25 20:06 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-25 21:58 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -141,23 +141,23 @@
       "minOSVersion": "16.1"
     },
     {
-      "name": "Discord (Astral 0.69.0)",
+      "name": "Discord (Astral 0.70.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "astral-app",
-      "version": "361.0_0.69.0",
+      "version": "361.0_0.70.0",
       "versionDate": "2026-12-25",
-      "size": 108661760,
+      "size": 108700791,
       "minOSVersion": "18.0",
       "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0.ipa",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0.ipa",
       "versions": [
         {
-          "version": "361.0_0.69.0",
+          "version": "361.0_0.70.0",
           "date": "2026-12-25",
           "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0.ipa",
-          "size": 108661760,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0.ipa",
+          "size": 108700791,
           "minOSVersion": "18.0"
         }
       ],
