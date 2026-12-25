@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-25 12:16 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-25 20:06 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -81,31 +81,31 @@
       "size": 146940564
     },
     {
-      "name": "YTMACE (0.2.1)",
+      "name": "YouTube Music (YTMACE 0.2.1)",
       "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "TubeVault",
+      "developerName": "@ipavault",
       "version": "9.51.1",
       "versionDate": "2026-12-23",
-      "size": 106355420,
+      "size": 115154881,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+      "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "9.51.1",
           "date": "2026-12-23",
-          "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-          "size": 106355420,
+          "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+          "size": 115154881,
           "minOSVersion": "17.0"
         }
       ],
-      "subtitle": "Tweaks: YTMACE",
-      "tintColor": "#D68A8A",
-      "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+      "subtitle": "Tweaks: PathRedirect, YTMACE",
+      "tintColor": "#D68A99",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2110.png",
       "bundleID": "com.google.ios.youtubemusic",
-      "fullDate": "20261223191307",
+      "fullDate": "20261223224412",
       "type": 1
     },
     {
@@ -141,23 +141,23 @@
       "minOSVersion": "16.1"
     },
     {
-      "name": "Discord (Astral 0.65.0)",
+      "name": "Discord (Astral 0.69.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "astral-app",
-      "version": "361.0_0.65.0",
+      "version": "361.0_0.69.0",
       "versionDate": "2026-12-25",
-      "size": 107164711,
+      "size": 108661760,
       "minOSVersion": "18.0",
       "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0.ipa",
       "versions": [
         {
-          "version": "361.0_0.65.0",
+          "version": "361.0_0.69.0",
           "date": "2026-12-25",
           "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
-          "size": 107164711,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0.ipa",
+          "size": 108661760,
           "minOSVersion": "18.0"
         }
       ],
