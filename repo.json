@@ -3,7 +3,7 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-24 22:00 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-25 12:16 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
@@ -38,7 +38,7 @@
       "versionDate": "2026-12-21",
       "size": 157430465,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED mode, default quality and player gestures. This cracked build removes the DRM check so premium features work without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "A modified YouTube build with YTLite's YouTube Plus tweaks, adding video, audio and thumbnail downloads, SponsorBlock, layout and tab controls, OLED mode, default quality and player gestures. This cracked build removes the DRM check so premium features work without a subscription.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YouTube_v21.51.1_YTPlus_v6.0.3_cracked%5Btg@tubevault%5D.ipa",
       "versions": [
@@ -88,7 +88,7 @@
       "versionDate": "2026-12-23",
       "size": 106355420,
       "minOSVersion": "17.0",
-      "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and Picture in Picture. It also adds SponsorBlock and Return YouTube Dislike.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
       "versions": [
@@ -119,13 +119,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "168",
-          "date": "2026-12-21T13:17:56Z",
-          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- c4c2b2475 remove the view details button from the home hero @tapframe  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3081)](https://github.com/NuvioMedia/NuvioMobile/pull/3081) @jhojhocraazy  \r\n- [feat(mdblist): send the completion threshold with scrobbles (#3055)](https://github.com/NuvioMedia/NuvioMobile/pull/3055) @skoruppa  \r\n- [fix(mdblist): drop paused playback when marking items watched (#3073)](https://github.com/NuvioMedia/NuvioMobile/pull/3073) @skoruppa  \r\n- [fix(subtitles): fix external add-on ASS sync, duplicates and visibility (#3068)](https://github.com/NuvioMedia/NuvioMobile/pull/3068) @kernexshadow  \r\n- [i18n(it): add missing Italian strings (#3070)](https://github.com/NuvioMedia/NuvioMobile/pull/3070) @WhiteGiso  \r\n- [fix(home): honor showInHome and required extras for home catalogs (#3069)](https://github.com/NuvioMedia/NuvioMobile/pull/3069) @Niklaus1911  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3063)](https://github.com/NuvioMedia/NuvioMobile/pull/3063) @jhojhocraazy  \r\n- [fix(calendar): leave out dropped and paused series of the Nuvio library (#3061)](https://github.com/NuvioMedia/NuvioMobile/pull/3061) @skoruppa  \r\n- [i18n: add French strings for rewatch tracking and library statuses (#3047)](https://github.com/NuvioMedia/NuvioMobile/pull/3047) @SK-Gits  \r\n- [i18n(el): sync the Greek locale with 1.1.0-beta.9 (rewatch tracking, library badge, catalogs, formatter) (#3059)](https://github.com/NuvioMedia/NuvioMobile/pull/3059) @nosvasedis  \r\n- [Update Hungarian translation (Simkl rewatch tracking, formatter preset, rating order) (#3056)](https://github.com/NuvioMedia/NuvioMobile/pull/3056) @emgeje  \r\n- [i18n(vi): update strings, mdblist, ratings, and usenet (#3054)](https://github.com/NuvioMedia/NuvioMobile/pull/3054) @blueocean2308  \r\n- [fix: Preserve scraper logos on plugin streams (#3053)](https://github.com/NuvioMedia/NuvioMobile/pull/3053) @WhiteGiso  \r\n- [fix(mdblist): do not use the show runtime as the episode duration (#3051)](https://github.com/NuvioMedia/NuvioMobile/pull/3051) @skoruppa  \r\n- [feat(player): subtitle sync panel and subtitle toggle on the subtitles button (#2969)](https://github.com/NuvioMedia/NuvioMobile/pull/2969) @skoruppa  \r\n",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
-          "size": 93103064,
-          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c",
+          "version": "1.1.0-beta.11",
+          "buildVersion": "169",
+          "date": "2026-12-25T05:16:45Z",
+          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- [fix(i18n): localize trailer category labels in media details (#3131)](https://github.com/NuvioMedia/NuvioMobile/pull/3131) @maximesourdin  \r\n- [Fix #3158: Remove Debrid API keys at sign-out (#3166)](https://github.com/NuvioMedia/NuvioMobile/pull/3166) @DAnaeto  \r\n- [Reload Debrid settings and clear the cloud library when the profile changes (#3153)](https://github.com/NuvioMedia/NuvioMobile/pull/3153) @DAnaeto  \r\n- [Keep the next profile's plugins when a refresh is cancelled by a profile switch (#3149)](https://github.com/NuvioMedia/NuvioMobile/pull/3149) @DAnaeto  \r\n- [Do not crash on unexpected plugin settings layouts (#3156)](https://github.com/NuvioMedia/NuvioMobile/pull/3156) @DAnaeto  \r\n- [Fix #3106: Limit the QuickJS stack on iOS so plugin recursion cannot crash the app (#3138)](https://github.com/NuvioMedia/NuvioMobile/pull/3138) @DAnaeto  \r\n- [fix(profiles): show the primary profile on new accounts (#3134)](https://github.com/NuvioMedia/NuvioMobile/pull/3134) @vinayworks666  \r\n- [i18n(vi): add subtitle sync strings to autosync_toast_strings (#3128)](https://github.com/NuvioMedia/NuvioMobile/pull/3128) @blueocean2308  \r\n- [fix(player): stop at the real position when the stream dies mid-way (#3124)](https://github.com/NuvioMedia/NuvioMobile/pull/3124) @kernexshadow  \r\n- [fix(ios): stop the vo thread from changing the video layer (#3123)](https://github.com/NuvioMedia/NuvioMobile/pull/3123) @Larson-Logan  \r\n- [fix(player): play a video file served at a playlist address (#3122)](https://github.com/NuvioMedia/NuvioMobile/pull/3122) @joaotolovi  \r\n- [feat(trailers): show addon trailer descriptions on trailer cards (#3116)](https://github.com/NuvioMedia/NuvioMobile/pull/3116) @skoruppa  \r\n- [fix(watch-progress): keep the credits marker when applying synced progress (#3115)](https://github.com/NuvioMedia/NuvioMobile/pull/3115) @ibrahim-iqbal  \r\n- [fix(trakt): download only the watchlist or lists that changed (#3114)](https://github.com/NuvioMedia/NuvioMobile/pull/3114) @skoruppa  \r\n- [fix(trackers): stop clearing and re-adding watched episodes (#3112)](https://github.com/NuvioMedia/NuvioMobile/pull/3112) @skoruppa  \r\n- [fix(player): show the next episode card after a short credits tail (#3111)](https://github.com/NuvioMedia/NuvioMobile/pull/3111) @skoruppa  \r\n- [Send NuvioMobile as the User-Agent (#3110)](https://github.com/NuvioMedia/NuvioMobile/pull/3110) @skoruppa  \r\n- [Add Slovenian translation (#3097)](https://github.com/NuvioMedia/NuvioMobile/pull/3097) @klemenko1  \r\n- [fix(simkl): read the anime watched fallback only while Simkl is the watch source (#3108)](https://github.com/NuvioMedia/NuvioMobile/pull/3108) @skoruppa  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3107)](https://github.com/NuvioMedia/NuvioMobile/pull/3107) @jhojhocraazy  \r\n- [fix(streams): open the stream actions on long press for media server streams (#3105)](https://github.com/NuvioMedia/NuvioMobile/pull/3105) @skoruppa  \r\n- [fix(player): match numbered opening and ending chapters and longer end credits (#3104)](https://github.com/NuvioMedia/NuvioMobile/pull/3104) @skoruppa  \r\n- [i18n: add French strings for subtitle sync panel and subtitle toggle (#3103)](https://github.com/NuvioMedia/NuvioMobile/pull/3103) @SK-Gits  \r\n- [Update Hungarian translation (subtitle sync panel) (#3093)](https://github.com/NuvioMedia/NuvioMobile/pull/3093) @emgeje  \r\n- [feat(player): let the addon of the current episode supply the next one first (#3048)](https://github.com/NuvioMedia/NuvioMobile/pull/3048) @skoruppa  \r\n",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-full-release.ipa",
+          "size": 93425280,
+          "sha256": "dfa61cb41d74484b98ff40434bec12c112448c6356b3c9b7ace37a52626fc02b",
           "minOSVersion": "16.1"
         }
       ],
@@ -135,29 +135,29 @@
           "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
         }
       },
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
-      "version": "1.1.0-beta.10",
-      "size": 93103064,
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-full-release.ipa",
+      "version": "1.1.0-beta.11",
+      "size": 93425280,
       "minOSVersion": "16.1"
     },
     {
-      "name": "Discord (Astral 0.60.0)",
+      "name": "Discord (Astral 0.65.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "astral-app",
-      "version": "361.0_0.60.0",
-      "versionDate": "2026-12-24",
-      "size": 106900415,
+      "version": "361.0_0.65.0",
+      "versionDate": "2026-12-25",
+      "size": 107164711,
       "minOSVersion": "18.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.0/astral-0.60.0.ipa",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
       "versions": [
         {
-          "version": "361.0_0.60.0",
-          "date": "2026-12-24",
+          "version": "361.0_0.65.0",
+          "date": "2026-12-25",
           "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.0/astral-0.60.0.ipa",
-          "size": 106900415,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
+          "size": 107164711,
           "minOSVersion": "18.0"
         }
       ],
@@ -165,7 +165,7 @@
       "tintColor": "#9292BA",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261224014909",
+      "fullDate": "20261225002736",
       "type": 1
     },
     {
@@ -176,15 +176,15 @@
       "versionDate": "2026-12-16",
       "size": 150757691,
       "minOSVersion": "16.0",
-      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
-      "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.50.0",
           "date": "2026-12-16",
           "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
-          "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
           "size": 150757691,
           "minOSVersion": "16.0"
         }
@@ -204,15 +204,15 @@
       "versionDate": "2026-12-23",
       "size": 303359810,
       "minOSVersion": "15.4",
-      "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2123.png",
-      "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.55",
           "date": "2026-12-23",
           "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the…",
-          "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
           "size": 303359810,
           "minOSVersion": "15.4"
         }
@@ -232,15 +232,15 @@
       "versionDate": "2026-12-22",
       "size": 571309176,
       "minOSVersion": "14.0",
-      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
-      "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.3.0",
           "date": "2026-12-22",
           "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-          "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
           "size": 571309176,
           "minOSVersion": "14.0"
         }
@@ -311,7 +311,7 @@
       "versionDate": "2026-12-22",
       "size": 90496603,
       "minOSVersion": "16.0",
-      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are available without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -339,7 +339,7 @@
       "versionDate": "2026-12-16",
       "size": 224563593,
       "minOSVersion": "18.0",
-      "localizedDescription": "MyFitnessPal is a calorie counter and nutrition tracker with a built-in AI Coach for logging food and hitting your goals. This build unlocks the subscription, though some features are server-sided and won't be accessible.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "MyFitnessPal is a calorie counter and nutrition tracker with a built-in AI Coach for logging food and hitting your goals. This build unlocks the subscription, though some features are server-sided and won't be accessible.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/MyFitnessPal_26.50.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "versions": [
@@ -367,7 +367,7 @@
       "versionDate": "2025-04-24",
       "size": 61704079,
       "minOSVersion": "7.0",
-      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "Balatro is a poker roguelike where you build scoring hands from decks of cards and jokers to beat escalating blinds.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Balatro_1.0.1o.png",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Balatro_1.0.1o.ipa",
       "versions": [
