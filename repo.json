@@ -3,32 +3,38 @@
   "identifier": "com.peoples.repo",
   "author": "Longopy",
   "website": "https://github.com/longopy/peoples-repository",
-  "subtitle": "The apps that all the People need. Updated at: 2026-12-29 01:07 UTC",
+  "subtitle": "The apps that all the People need. Updated at: 2026-12-29 13:34 UTC",
   "description": "A repository containing all the essential apps for the People.",
   "tintColor": "#10ADEB",
   "iconURL": "https://raw.githubusercontent.com/longopy/peoples-repository/refs/heads/main/assets/logo.webp",
   "apps": [
     {
-      "name": "Retrine (1.0.5 Beta 7 - Not Patched) IPAVault",
+      "name": "Retrine (1.0.5 Beta 7 - Not Patched) oneulddu",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
+      "version": "9.2.10",
+      "versionDate": "2026-12-29",
+      "size": 203100101,
+      "minOSVersion": "16.1",
+      "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Works with a free certificate too.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "subtitle": "Mod by oneulddu, Build by IPAVault",
-      "localizedDescription": "This is a modded version of Spotify with Retrine, Clover, and Pixie injected. This works with sidestore!!\nRetrine is a fork of Vitrine by oneulddu.\nRead more here https://github.com/oneulddu/Retrine",
-      "tintColor": "#7FD29D",
+      "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.7-free.ipa",
       "versions": [
         {
           "version": "9.2.10",
-          "date": "2026-12-29T00:00:00Z",
-          "localizedDescription": "This uses 9.2.10 version of Spotify with Clover and Pixie injected.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.5-b7)%20No%20Plugins.ipa",
-          "size": 200239016
+          "date": "2026-12-29",
+          "localizedDescription": "A modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.7-free.ipa",
+          "size": 203100101,
+          "minOSVersion": "16.1"
         }
       ],
-      "appPermissions": {},
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20(Retrine%201.0.5-b7)%20No%20Plugins.ipa",
-      "version": "9.2.10",
-      "size": 200239016
+      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
+      "tintColor": "#7FD29D",
+      "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261229123518",
+      "type": 1
     },
     {
       "name": "YTPlus/YTLite Cracked (6.0.3)",
@@ -90,13 +96,13 @@
       "minOSVersion": "17.0",
       "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "9.51.1",
           "date": "2026-12-23",
           "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
           "size": 115154881,
           "minOSVersion": "17.0"
         }
@@ -119,13 +125,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.0-beta.12",
-          "buildVersion": "170",
-          "date": "2026-12-26T22:55:02Z",
-          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- d78165bae fix(autosync): align sparse subtitles to exact cue starts @tapframe  \r\n- 3e0e30186 fix(ios): use the shared cue search and rename the Usenet test @tapframe  \r\n- [Fix #3192: Keep the audio track when an ASS subtitle rebuilds the player (#3193)](https://github.com/NuvioMedia/NuvioMobile/pull/3193) @DAnaeto  \r\n- bb4099922 fix(addons): merge local edits with the latest server list @tapframe  \r\n- [fix(player): do not read any video file served at a playlist address whole (#3180)](https://github.com/NuvioMedia/NuvioMobile/pull/3180) @skoruppa  \r\n- [fix(profiles): say why the PIN could not be checked in the profile switcher (#3173)](https://github.com/NuvioMedia/NuvioMobile/pull/3173) @vinayworks666  \r\n- [Fix #3162: Look up skip times again after a failed request (#3171)](https://github.com/NuvioMedia/NuvioMobile/pull/3171) @DAnaeto  \r\n- [Keep the resume position when the source changes before playback starts (#3151)](https://github.com/NuvioMedia/NuvioMobile/pull/3151) @DAnaeto  \r\n- [Stop requesting a failed next page without end in folders and comments (#3152)](https://github.com/NuvioMedia/NuvioMobile/pull/3152) @DAnaeto  \r\n- [Accept add-on manifests with null behaviorHints (#3157)](https://github.com/NuvioMedia/NuvioMobile/pull/3157) @DAnaeto  \r\n- [fix(player): unlock the rotation after Android restarted the app (#3136)](https://github.com/NuvioMedia/NuvioMobile/pull/3136) @vinayworks666  \r\n- [fix(trakt): honor Retry-After on activity checks (#3101)](https://github.com/NuvioMedia/NuvioMobile/pull/3101) @Niklaus1911  \r\n- [feat(autosync): faster embedded subtitle sync, cut recovery, and audio sync resume fixes (#3026)](https://github.com/NuvioMedia/NuvioMobile/pull/3026) @DavidVamaiotu  \r\n- [feat(usenet): per-indexer search modes, filters, sort priority and result labels (#3044)](https://github.com/NuvioMedia/NuvioMobile/pull/3044) @kernexshadow  \r\n",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
-          "size": 93687418,
-          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
+          "version": "1.1.0-beta.13",
+          "buildVersion": "171",
+          "date": "2026-12-29T07:20:15Z",
+          "localizedDescription": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- e8dc38deb match detail action icons @tapframe  \r\n- [Update Spanish mobile translations (#3238)](https://github.com/NuvioMedia/NuvioMobile/pull/3238) @IberianSoldierPC  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3240)](https://github.com/NuvioMedia/NuvioMobile/pull/3240) @jhojhocraazy  \r\n- [i18n: add French strings for Usenet filters and partial sync status (#3210)](https://github.com/NuvioMedia/NuvioMobile/pull/3210) @SK-Gits  \r\n- [Fix #3199: Keep the subtitle when switching to other decoders (#3207)](https://github.com/NuvioMedia/NuvioMobile/pull/3207) @DAnaeto  \r\n- [Fix #3198: Apply an audio track picked while the video loads (#3206)](https://github.com/NuvioMedia/NuvioMobile/pull/3206) @DAnaeto  \r\n- [Fix #3197: Select an add-on ASS subtitle despite a preferred language (#3205)](https://github.com/NuvioMedia/NuvioMobile/pull/3205) @DAnaeto  \r\n- [Fix #3196: Restore the right one of several matching audio tracks (#3204)](https://github.com/NuvioMedia/NuvioMobile/pull/3204) @DAnaeto  \r\n- [Fix #3195: Keep the position when an ASS subtitle rebuilds the player (#3203)](https://github.com/NuvioMedia/NuvioMobile/pull/3203) @DAnaeto  \r\n- [i18n(vi): update usenet strings and autosync toast (#3200)](https://github.com/NuvioMedia/NuvioMobile/pull/3200) @blueocean2308  \r\n",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+          "size": 93870710,
+          "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
           "minOSVersion": "16.1"
         }
       ],
@@ -135,9 +141,9 @@
           "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
         }
       },
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
-      "version": "1.1.0-beta.12",
-      "size": 93687418,
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+      "version": "1.1.0-beta.13",
+      "size": 93870710,
       "minOSVersion": "16.1"
     },
     {
@@ -178,13 +184,13 @@
       "minOSVersion": "16.0",
       "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
       "versions": [
         {
           "version": "2026.50.0",
           "date": "2026-12-16",
           "localizedDescription": "RedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
           "size": 150757691,
           "minOSVersion": "16.0"
         }
@@ -206,13 +212,13 @@
       "minOSVersion": "15.4",
       "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2123.png",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.55",
           "date": "2026-12-23",
           "localizedDescription": "A modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the…",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
           "size": 303359810,
           "minOSVersion": "15.4"
         }
@@ -234,13 +240,13 @@
       "minOSVersion": "14.0",
       "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "48.3.0",
           "date": "2026-12-22",
           "localizedDescription": "A TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
           "size": 571309176,
           "minOSVersion": "14.0"
         }
@@ -262,13 +268,13 @@
       "minOSVersion": "16.4",
       "localizedDescription": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2189.png",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2189-Twitch%2032.5%20%28TwitchAdBlock%200.1.41%29%20Glass.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2189-Twitch%2032.5%20%28TwitchAdBlock%200.1.41%29%20Glass.ipa",
       "versions": [
         {
           "version": "32.5",
           "date": "2026-12-27",
           "localizedDescription": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2189-Twitch%2032.5%20%28TwitchAdBlock%200.1.41%29%20Glass.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2189-Twitch%2032.5%20%28TwitchAdBlock%200.1.41%29%20Glass.ipa",
           "size": 206690361,
           "minOSVersion": "16.4"
         }
